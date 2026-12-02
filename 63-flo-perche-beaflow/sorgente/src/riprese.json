@@ -1,0 +1,80 @@
+{
+ "viewport": {
+  "width": 1180,
+  "height": 820
+ },
+ "quadri": [
+  {
+   "scena": "notte",
+   "img": "notte-1.jpg",
+   "tipo": "tocco",
+   "box": [
+    674,
+    572,
+    44,
+    44
+   ]
+  },
+  {
+   "scena": "notte",
+   "img": "notte-2.jpg",
+   "tipo": "tocco",
+   "box": [
+    46,
+    424,
+    105,
+    44
+   ]
+  },
+  {
+   "scena": "notte",
+   "img": "notte-3.jpg",
+   "tipo": "tocco",
+   "box": [
+    46,
+    418,
+    672,
+    56
+   ]
+  },
+  {
+   "scena": "notte",
+   "img": "notte-4.jpg",
+   "tipo": "vista",
+   "box": [
+    366,
+    229,
+    448,
+    32
+   ]
+  },
+  {
+   "scena": "mail",
+   "img": "mail-1.jpg",
+   "tipo": "vista",
+   "box": [
+    32,
+    64,
+    1116,
+    34
+   ]
+  },
+  {
+   "scena": "oggi",
+   "img": "oggi-1.jpg",
+   "tipo": "vista",
+   "box": null
+  },
+  {
+   "scena": "agenda",
+   "img": "agenda-1.jpg",
+   "tipo": "vista",
+   "box": [
+    657,
+    513,
+    229,
+    95
+   ]
+  }
+ ]
+}

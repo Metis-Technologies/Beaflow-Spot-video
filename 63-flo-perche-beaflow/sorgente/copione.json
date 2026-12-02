@@ -1,0 +1,11 @@
+{
+  "_": "Fonte unica di frasi e fumetti. «voce» va a Higgsfield (Harrison), «fumetto» si legge a schermo. L'hook ha la scritta grande («battute», una riga per elemento) al posto del fumetto. La chiusura usa comune/voce/chiusura.mp3.",
+  "scene": [
+    {"id": "hook", "voce": "Nessuno ne parla, ma il tuo salone perde clienti quando è chiuso.", "fumetto": "", "battute": [["Nessuno ne", "parla, ma…"], ["…il tuo salone", "perde clienti", "quando è chiuso."]]},
+    {"id": "notte", "voce": "I clienti prenotano da soli, anche a mezzanotte.", "fumetto": "Prenotano da soli, anche di notte."},
+    {"id": "agenda", "voce": "Un'agenda sola per tutto il team, e il promemoria parte da solo.", "fumetto": "Un'agenda sola. Promemoria automatico."},
+    {"id": "gratis", "voce": "Si parte gratis: in cinque minuti sei online.", "fumetto": "Gratis. Online in 5 minuti."},
+    {"id": "app", "voce": "E lo installi sul tablet, come un'app.", "fumetto": "Lo installi come un'app."},
+    {"id": "chiusura", "voce": "", "fumetto": ""}
+  ]
+}

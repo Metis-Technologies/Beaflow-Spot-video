@@ -1,0 +1,2210 @@
+{
+ "viewport": {
+  "width": 1180,
+  "height": 820
+ },
+ "quadri": [
+  {
+   "scena": "invito",
+   "img": "0001.jpg",
+   "tipo": "vista",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "invito",
+   "img": "0002.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "invito",
+   "img": "0003.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "invito",
+   "img": "0004.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "invito",
+   "img": "0005.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "invito",
+   "img": "0006.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "invito",
+   "img": "0007.jpg",
+   "tipo": "tocco",
+   "box": [
+    32,
+    417,
+    280,
+    56
+   ],
+   "col": [
+    32,
+    1116
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0008.jpg",
+   "tipo": "vista",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0009.jpg",
+   "tipo": "tocco",
+   "box": [
+    686,
+    394,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0010.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    394,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0011.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    394,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0012.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    394,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0013.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    394,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0014.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    394,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0015.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0016.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0017.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0018.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0019.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0020.jpg",
+   "tipo": "tocco",
+   "box": [
+    686,
+    337,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0021.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    337,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0022.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    337,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0023.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    337,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0024.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    337,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0025.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    337,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0026.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0027.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0028.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0029.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0030.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0031.jpg",
+   "tipo": "tocco",
+   "box": [
+    816,
+    338,
+    267,
+    46
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0032.jpg",
+   "tipo": "scrive",
+   "box": [
+    816,
+    338,
+    267,
+    46
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0033.jpg",
+   "tipo": "scrive",
+   "box": [
+    816,
+    338,
+    267,
+    46
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0034.jpg",
+   "tipo": "scrive",
+   "box": [
+    816,
+    338,
+    267,
+    46
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0035.jpg",
+   "tipo": "scrive",
+   "box": [
+    816,
+    338,
+    267,
+    46
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0036.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0037.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0038.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0039.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0040.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0041.jpg",
+   "tipo": "tocco",
+   "box": [
+    686,
+    337,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0042.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    315,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0043.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    315,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0044.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    315,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0045.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    315,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0046.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0047.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0048.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0049.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0050.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "account",
+   "img": "0051.jpg",
+   "tipo": "tocco",
+   "box": [
+    686,
+    424,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0052.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    424,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0053.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    424,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0054.jpg",
+   "tipo": "scrive",
+   "box": [
+    686,
+    424,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "account",
+   "img": "0055.jpg",
+   "tipo": "tocco",
+   "box": [
+    686,
+    504,
+    398,
+    48
+   ],
+   "col": [
+    686,
+    398
+   ]
+  },
+  {
+   "scena": "mail",
+   "img": "0056.jpg",
+   "tipo": "vista",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "mail",
+   "img": "0057.jpg",
+   "tipo": "tocco",
+   "box": [
+    513,
+    455,
+    154,
+    48
+   ],
+   "col": null
+  },
+  {
+   "scena": "mail",
+   "img": "0058.jpg",
+   "tipo": "vista",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "tipo",
+   "img": "0059.jpg",
+   "tipo": "vista",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "tipo",
+   "img": "0060.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "tipo",
+   "img": "0061.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "tipo",
+   "img": "0062.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "tipo",
+   "img": "0063.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "tipo",
+   "img": "0064.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "tipo",
+   "img": "0065.jpg",
+   "tipo": "tocco",
+   "box": [
+    110,
+    140,
+    552,
+    388
+   ],
+   "col": [
+    110,
+    960
+   ]
+  },
+  {
+   "scena": "tipo",
+   "img": "0066.jpg",
+   "tipo": "vista",
+   "box": [
+    110,
+    140,
+    552,
+    388
+   ],
+   "col": [
+    110,
+    960
+   ]
+  },
+  {
+   "scena": "tipo",
+   "img": "0067.jpg",
+   "tipo": "tocco",
+   "box": [
+    960,
+    748,
+    142,
+    48
+   ],
+   "col": [
+    78,
+    1024
+   ]
+  },
+  {
+   "scena": "dati",
+   "img": "0068.jpg",
+   "tipo": "vista",
+   "box": null,
+   "col": null,
+   "dura": 0.45
+  },
+  {
+   "scena": "dati",
+   "img": "0069.jpg",
+   "tipo": "tocco",
+   "box": [
+    238,
+    383,
+    704,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.3
+  },
+  {
+   "scena": "dati",
+   "img": "0070.jpg",
+   "tipo": "scrive",
+   "box": [
+    238,
+    383,
+    704,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "dati",
+   "img": "0071.jpg",
+   "tipo": "scrive",
+   "box": [
+    238,
+    383,
+    704,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "dati",
+   "img": "0072.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0073.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0074.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0075.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0076.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0077.jpg",
+   "tipo": "tocco",
+   "box": [
+    238,
+    292,
+    704,
+    140
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.3
+  },
+  {
+   "scena": "dati",
+   "img": "0078.jpg",
+   "tipo": "vista",
+   "box": [
+    238,
+    292,
+    96,
+    96
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.45
+  },
+  {
+   "scena": "dati",
+   "img": "0079.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0080.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0081.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0082.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0083.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0084.jpg",
+   "tipo": "tocco",
+   "box": [
+    238,
+    338,
+    704,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.3
+  },
+  {
+   "scena": "dati",
+   "img": "0085.jpg",
+   "tipo": "scrive",
+   "box": [
+    238,
+    338,
+    704,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.25
+  },
+  {
+   "scena": "dati",
+   "img": "0086.jpg",
+   "tipo": "scrive",
+   "box": [
+    238,
+    338,
+    704,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.25
+  },
+  {
+   "scena": "dati",
+   "img": "0087.jpg",
+   "tipo": "vista",
+   "box": [
+    238,
+    390,
+    704,
+    231
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.9
+  },
+  {
+   "scena": "dati",
+   "img": "0088.jpg",
+   "tipo": "tocco",
+   "box": [
+    239,
+    391,
+    702,
+    52
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.55
+  },
+  {
+   "scena": "dati",
+   "img": "0089.jpg",
+   "tipo": "vista",
+   "box": [
+    238,
+    433,
+    704,
+    156
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.8
+  },
+  {
+   "scena": "dati",
+   "img": "0090.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0091.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0092.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0093.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0094.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0095.jpg",
+   "tipo": "tocco",
+   "box": [
+    368,
+    339,
+    573,
+    46
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.3
+  },
+  {
+   "scena": "dati",
+   "img": "0096.jpg",
+   "tipo": "scrive",
+   "box": [
+    368,
+    339,
+    573,
+    46
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "dati",
+   "img": "0097.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0098.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0099.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0100.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0101.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null,
+   "dura": 0.045
+  },
+  {
+   "scena": "dati",
+   "img": "0102.jpg",
+   "tipo": "tocco",
+   "box": [
+    238,
+    339,
+    704,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.3
+  },
+  {
+   "scena": "dati",
+   "img": "0103.jpg",
+   "tipo": "scrive",
+   "box": [
+    238,
+    339,
+    704,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "dati",
+   "img": "0104.jpg",
+   "tipo": "tocco",
+   "box": [
+    238,
+    547,
+    704,
+    96
+   ],
+   "col": [
+    238,
+    704
+   ],
+   "dura": 0.3
+  },
+  {
+   "scena": "dati",
+   "img": "0105.jpg",
+   "tipo": "scrive",
+   "box": [
+    238,
+    547,
+    704,
+    96
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "dati",
+   "img": "0106.jpg",
+   "tipo": "scrive",
+   "box": [
+    238,
+    547,
+    704,
+    96
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "dati",
+   "img": "0107.jpg",
+   "tipo": "tocco",
+   "box": [
+    960,
+    724,
+    142,
+    48
+   ],
+   "col": [
+    78,
+    1024
+   ],
+   "dura": 0.3
+  },
+  {
+   "scena": "orari",
+   "img": "0108.jpg",
+   "tipo": "vista",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "orari",
+   "img": "0109.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "orari",
+   "img": "0110.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "orari",
+   "img": "0111.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "orari",
+   "img": "0112.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "orari",
+   "img": "0113.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "orari",
+   "img": "0114.jpg",
+   "tipo": "vista",
+   "box": [
+    238,
+    555,
+    384,
+    44
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "orari",
+   "img": "0115.jpg",
+   "tipo": "tocco",
+   "box": [
+    960,
+    724,
+    142,
+    48
+   ],
+   "col": [
+    78,
+    1024
+   ]
+  },
+  {
+   "scena": "servizi",
+   "img": "0116.jpg",
+   "tipo": "vista",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "servizi",
+   "img": "0117.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "servizi",
+   "img": "0118.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "servizi",
+   "img": "0119.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "servizi",
+   "img": "0120.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "servizi",
+   "img": "0121.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "servizi",
+   "img": "0122.jpg",
+   "tipo": "tocco",
+   "box": [
+    765,
+    337,
+    104,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "servizi",
+   "img": "0123.jpg",
+   "tipo": "scrive",
+   "box": [
+    765,
+    337,
+    104,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "servizi",
+   "img": "0124.jpg",
+   "tipo": "scrive",
+   "box": [
+    765,
+    337,
+    104,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "servizi",
+   "img": "0125.jpg",
+   "tipo": "tocco",
+   "box": [
+    765,
+    402,
+    104,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "servizi",
+   "img": "0126.jpg",
+   "tipo": "scrive",
+   "box": [
+    765,
+    402,
+    104,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "servizi",
+   "img": "0127.jpg",
+   "tipo": "scrive",
+   "box": [
+    765,
+    402,
+    104,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "servizi",
+   "img": "0128.jpg",
+   "tipo": "tocco",
+   "box": [
+    960,
+    748,
+    142,
+    48
+   ],
+   "col": [
+    78,
+    1024
+   ]
+  },
+  {
+   "scena": "staff",
+   "img": "0129.jpg",
+   "tipo": "vista",
+   "box": [
+    259,
+    445,
+    662,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "staff",
+   "img": "0130.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "staff",
+   "img": "0131.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "staff",
+   "img": "0132.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "staff",
+   "img": "0133.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "staff",
+   "img": "0134.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "staff",
+   "img": "0135.jpg",
+   "tipo": "tocco",
+   "box": [
+    238,
+    401,
+    150,
+    36
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "staff",
+   "img": "0136.jpg",
+   "tipo": "vista",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "staff",
+   "img": "0137.jpg",
+   "tipo": "tocco",
+   "box": [
+    259,
+    422,
+    606,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "staff",
+   "img": "0138.jpg",
+   "tipo": "scrive",
+   "box": [
+    259,
+    422,
+    606,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "staff",
+   "img": "0139.jpg",
+   "tipo": "scrive",
+   "box": [
+    259,
+    422,
+    606,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "staff",
+   "img": "0140.jpg",
+   "tipo": "scrive",
+   "box": [
+    259,
+    422,
+    606,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "staff",
+   "img": "0141.jpg",
+   "tipo": "scrive",
+   "box": [
+    259,
+    422,
+    606,
+    48
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "staff",
+   "img": "0142.jpg",
+   "tipo": "vista",
+   "box": [
+    238,
+    401,
+    704,
+    222
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "lancio",
+   "img": "0143.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "lancio",
+   "img": "0144.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "lancio",
+   "img": "0145.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "lancio",
+   "img": "0146.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "lancio",
+   "img": "0147.jpg",
+   "tipo": "scorre",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "lancio",
+   "img": "0148.jpg",
+   "tipo": "tocco",
+   "box": [
+    259,
+    524,
+    13,
+    20
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "lancio",
+   "img": "0149.jpg",
+   "tipo": "vista",
+   "box": [
+    259,
+    552,
+    13,
+    20
+   ],
+   "col": [
+    238,
+    704
+   ]
+  },
+  {
+   "scena": "lancio",
+   "img": "0150.jpg",
+   "tipo": "tocco",
+   "box": [
+    879,
+    724,
+    223,
+    48
+   ],
+   "col": [
+    78,
+    1024
+   ]
+  },
+  {
+   "scena": "successo",
+   "img": "0151.jpg",
+   "tipo": "vista",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "successo",
+   "img": "0151.jpg",
+   "tipo": "tocco",
+   "box": [
+    366,
+    558,
+    448,
+    48
+   ],
+   "col": [
+    366,
+    448
+   ]
+  },
+  {
+   "scena": "pagina",
+   "img": "p0001.jpg",
+   "tipo": "indica",
+   "box": [
+    40,
+    445,
+    486,
+    75
+   ],
+   "col": null,
+   "inquadra": [
+    1.9,
+    316,
+    265,
+    350
+   ],
+   "scoperta": true
+  },
+  {
+   "scena": "pagina",
+   "img": "p0002.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0003.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0004.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0005.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0006.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0007.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0008.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0009.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0010.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0011.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0012.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0013.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0014.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0015.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0016.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0017.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0018.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0019.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0020.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0021.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0022.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0023.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0024.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0025.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0026.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0027.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0028.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0029.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0030.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0031.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0032.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0033.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0034.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0035.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0036.jpg",
+   "tipo": "indica",
+   "box": [
+    807,
+    557,
+    302,
+    44
+   ],
+   "col": null,
+   "inquadra": [
+    1.09,
+    590,
+    410,
+    715
+   ]
+  },
+  {
+   "scena": "pagina",
+   "img": "p0037.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0038.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0039.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0040.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0041.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0042.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0043.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0044.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0045.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0046.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0047.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0048.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0049.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0050.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0051.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0052.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0053.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0054.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0055.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0056.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0057.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0058.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0059.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0060.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0061.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0062.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0063.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0064.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0065.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0066.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0067.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0068.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0069.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0070.jpg",
+   "tipo": "lento",
+   "box": null,
+   "col": null
+  },
+  {
+   "scena": "pagina",
+   "img": "p0071.jpg",
+   "tipo": "indica",
+   "box": [
+    46,
+    110,
+    312,
+    36
+   ],
+   "col": null,
+   "inquadra": [
+    1.75,
+    340,
+    330,
+    715
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "_": "Fonte unica di frasi e fumetti. «voce» va a Higgsfield (Harrison), «fumetto» si legge a schermo, «tappa» è il titoletto in alto. La chiusura usa comune/voce/chiusura.mp3.",
+  "scene": [
+    {"id": "sigla", "tappa": "", "voce": "Ciao, sono Flo! Registriamo insieme il mio salone.", "fumetto": "Ciao, sono Flo! Registriamo il mio salone."},
+    {"id": "invito", "tappa": "Si parte", "voce": "Dalla pagina per i saloni, tocco «Inizia gratis».", "fumetto": "Tocco «Inizia gratis»."},
+    {"id": "account", "tappa": "Passo 1 di 6 · Account", "voce": "Scrivo nome, email, telefono e una password.", "fumetto": "Nome, email, telefono e password."},
+    {"id": "mail", "tappa": "Conferma email", "voce": "Mi arriva una mail: la confermo con un tocco.", "fumetto": "Confermo la mail con un tocco."},
+    {"id": "tipo", "tappa": "Passo 2 di 6 · Attività", "voce": "Tocco «Parrucchiere»: è il mio mestiere!", "fumetto": "Parrucchiere: è il mio mestiere!"},
+    {"id": "dati", "tappa": "Passo 3 di 6 · Il salone", "voce": "Poi il nome del salone, l'indirizzo e il telefono.", "fumetto": "Nome, indirizzo e telefono del salone."},
+    {"id": "orari", "tappa": "Passo 4 di 6 · Orari", "voce": "Gli orari: dal martedì al sabato.", "fumetto": "Orari: dal martedì al sabato."},
+    {"id": "servizi", "tappa": "Passo 5 di 6 · Servizi", "voce": "Trovo i servizi già pronti, e sistemo i prezzi a modo mio.", "fumetto": "Servizi pronti, prezzi a modo mio."},
+    {"id": "staff", "tappa": "Passo 6 di 6 · Squadra", "voce": "Aggiungo Giulia, la mia collega.", "fumetto": "Aggiungo Giulia, la mia collega."},
+    {"id": "lancio", "tappa": "Passo 6 di 6 · Pubblica", "voce": "Accetto i termini, e pubblico!", "fumetto": "Accetto i termini e pubblico!"},
+    {"id": "successo", "tappa": "Fatto", "voce": "Fatto, il mio salone è online! Vado alla dashboard.", "fumetto": "Il salone è online! Vado alla dashboard."},
+    {"id": "dashboard", "tappa": "La dashboard", "voce": "Ecco la mia dashboard. Si comincia!", "fumetto": "Ecco la mia dashboard. Si comincia!"},
+    {"id": "saluto", "tappa": "", "voce": "Ciao da Flo, ci vediamo in salone!", "fumetto": "Ciao da Flo!"}
+  ],
+  "varianti": {
+    "_": "Finali alternativi: le scene della variante prendono il posto di quelle in «al_posto_di». «audio» = nome della clip in audio/.",
+    "pagina": {
+      "al_posto_di": [
+        "successo",
+        "dashboard"
+      ],
+      "scene": [
+        {
+          "id": "successo",
+          "audio": "successo-pagina",
+          "tappa": "Fatto",
+          "voce": "Fatto, il salone è online! Vediamo la mia pagina!",
+          "fumetto": "È online! Vediamo la mia pagina!"
+        },
+        {
+          "id": "pagina",
+          "audio": "pagina",
+          "tappa": "La mia pagina",
+          "voce": "Ecco il mio salone: da qui i clienti prenotano.",
+          "fumetto": "Ecco il mio salone: i clienti prenotano da qui."
+        }
+      ]
+    }
+  }
+}

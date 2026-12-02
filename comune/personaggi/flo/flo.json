@@ -1,0 +1,55 @@
+{
+  "tela": [
+    1700,
+    2040
+  ],
+  "cima_testa": 170,
+  "fondo_corpo": 1842,
+  "centro_x": 860,
+  "perni": {
+    "collo": [
+      860,
+      990
+    ],
+    "spalla_saluto": [
+      704,
+      1096
+    ],
+    "gomito_saluto": [
+      358,
+      897
+    ],
+    "spalla_libera": [
+      1127,
+      1060
+    ]
+  },
+  "punta_indice": [
+    1480,
+    1974
+  ],
+  "occhi": [
+    [
+      751,
+      532
+    ],
+    [
+      941,
+      532
+    ]
+  ],
+  "occhio_raggi": [
+    29,
+    37
+  ],
+  "bocca": [
+    860,
+    742
+  ],
+  "colori": {
+    "linea": "#1b1512",
+    "pelle": "#f0be99",
+    "oro": "#c6a670",
+    "fondo": "#f4efe9"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "numero": 57,
+  "nome": "assistente-ia",
+  "titolo": "Assistente IA",
+  "ossatura": "E",
+  "stile": "motion",
+  "tema": "chiaro",
+  "versione": 1,
+  "funzione": "assistente IA nel gestionale: risponde a ogni ora, sposta e crea appuntamenti, salva solo dopo il sì (COSA-GESTIAMO 2 bis)",
+  "note": "26/11: lotto E «Annuncio» (52–61), cartello «Cerchiamo…»; stile Motion causa → effetto. Voci con strumenti/voci-cli.py.",
+  "scene": [
+    {
+      "schermo": [
+        "Cerchiamo",
+        "chi non ha tempo",
+        "di cercare"
+      ],
+      "voce": "Cerchiamo chi non ha tempo di cercare.",
+      "voce_inizio": 0.05
+    },
+    {
+      "schermo": [
+        "Chiedilo",
+        "e basta"
+      ],
+      "voce": "Con Beaflow, chiedi all'assistente.",
+      "voce_inizio": 2.95
+    },
+    {
+      "schermo": [
+        "Anche a",
+        "mezzanotte"
+      ],
+      "voce": "Ti risponde a qualsiasi ora.",
+      "voce_inizio": 6.3
+    },
+    {
+      "schermo": [
+        "Salva solo",
+        "dopo il tuo sì"
+      ],
+      "voce": "E salva solo dopo il tuo sì.",
+      "voce_inizio": 9.8
+    }
+  ],
+  "dati": {}
+}

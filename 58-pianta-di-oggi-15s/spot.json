@@ -1,0 +1,47 @@
+{
+  "numero": 58,
+  "nome": "pianta-di-oggi",
+  "titolo": "Pianta di oggi",
+  "ossatura": "E",
+  "stile": "motion",
+  "tema": "chiaro",
+  "versione": 1,
+  "funzione": "pianta isometrica della pagina Oggi: postazioni, cabine, operatori di turno, un tocco apre l'appuntamento (COSA-GESTIAMO 2)",
+  "note": "26/11: lotto E «Annuncio» (52–61), cartello «Cerchiamo…»; stile Motion causa → effetto. Voci con strumenti/voci-cli.py.",
+  "scene": [
+    {
+      "schermo": [
+        "Cerchiamo",
+        "chi lavora",
+        "a memoria"
+      ],
+      "voce": "Cerchiamo chi lavora a memoria.",
+      "voce_inizio": 0.05
+    },
+    {
+      "schermo": [
+        "Il salone,",
+        "dall'alto"
+      ],
+      "voce": "Con Beaflow, vedi il salone dall'alto.",
+      "voce_inizio": 2.95
+    },
+    {
+      "schermo": [
+        "Chi è di turno,",
+        "e dove"
+      ],
+      "voce": "Postazioni, cabine, chi è di turno.",
+      "voce_inizio": 6.3
+    },
+    {
+      "schermo": [
+        "Un tocco,",
+        "ed è aperto"
+      ],
+      "voce": "Un tocco e apri l'appuntamento.",
+      "voce_inizio": 9.8
+    }
+  ],
+  "dati": {}
+}

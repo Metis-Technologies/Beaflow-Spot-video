@@ -1,0 +1,88 @@
+<!--@ICONA-->
+<svg viewBox="0 0 40 40" fill="none" stroke="#9A3B2E" stroke-width="3" stroke-linecap="round"><circle cx="17" cy="17" r="10"/><path d="M25 25l9 9M14 14a4 4 0 0 1 6 1"/></svg>
+<!--@CSS-->
+/* S1 · il menu infinito del gestionale */
+#menu{left:190px;top:1090px;width:700px;height:560px;overflow:hidden}
+#srch{z-index:2;box-shadow:0 -40px 0 30px #FFFDF8;position:absolute;left:30px;right:30px;top:28px;height:84px;border-radius:24px;background:#F4EEE2;display:flex;align-items:center;gap:14px;padding:0 22px;font-size:28px;color:#A89A7E}
+#srch b{color:var(--nero);font-weight:500}
+#mlist{position:absolute;left:30px;right:30px;top:130px}
+#mlist div{height:76px;border-bottom:2px solid #F1EADB;display:flex;align-items:center;font-size:28px;color:#4A4234}
+#mlist div::after{content:"›";margin-left:auto;color:#C9B9A0;font-size:36px}
+/* S2–S4 · la chat dell'assistente */
+#chat{left:130px;top:600px;width:820px;height:960px}
+#ch-h{position:absolute;left:40px;top:36px;display:flex;align-items:center;gap:16px;font-size:34px;font-weight:700}
+#ch-h i{width:56px;height:56px;border-radius:18px;background:#111;border:2px solid rgba(201,177,108,.7);display:flex;align-items:center;justify-content:center;font-family:"Fraunces",serif;font-size:34px;font-style:normal;color:var(--oro)}
+#ch-t{position:absolute;right:40px;top:44px;font-size:26px;color:#7A705E;display:flex;gap:10px;align-items:center;font-variant-numeric:tabular-nums}
+.msg{position:absolute;max-width:560px;padding:22px 26px;border-radius:30px;font-size:30px;line-height:1.3}
+#mu{right:40px;top:150px;background:var(--nero);color:#fff;border-bottom-right-radius:8px}
+#typ{left:40px;top:300px;background:#F4EEE2;color:#7A705E;opacity:0}
+#ma{left:40px;top:300px;background:#F4EEE2;color:var(--nero);border-bottom-left-radius:8px;opacity:0}
+#card2{position:absolute;left:40px;right:40px;top:450px;border-radius:30px;border:3px solid #E8DCC2;background:#FFFDF8;padding:26px;opacity:0}
+#card2 small{font-size:22px;letter-spacing:.12em;color:var(--ottone);font-weight:700}
+#card2 .r{display:flex;justify-content:space-between;font-size:28px;margin-top:14px;color:#7A705E}
+#card2 .r b{color:var(--nero);font-weight:650}
+#card2 .bt{display:flex;gap:16px;margin-top:24px}
+#card2 .bt div{flex:1;height:90px;border-radius:45px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:650}
+#ok2{background:var(--nero);color:#fff}#no2{background:#F4EEE2;color:#4A4234}
+#saved{position:absolute;left:40px;right:40px;bottom:40px;height:110px;border-radius:30px;background:var(--ottone);color:#fff;display:flex;align-items:center;gap:18px;padding:0 26px;font-size:30px;font-weight:650;opacity:0}
+#saved .chk{margin-left:auto}
+<!--@S1-->
+      <div id="menu" class="panel shadow"><div id="srch"><svg width="30" height="30" viewBox="0 0 40 40" fill="none" stroke="#A89A7E" stroke-width="3.4" stroke-linecap="round"><circle cx="17" cy="17" r="10"/><path d="M25 25l9 9"/></svg><b id="q1"></b><span id="cur">|</span></div>
+        <div id="mlist"><div>Agenda</div><div>Clienti</div><div>Servizi</div><div>Team</div><div>Cassa</div><div>Magazzino</div><div>Statistiche</div><div>Configurazione</div><div>Promozioni</div><div>Recensioni</div><div>Widget</div><div>Agenda</div><div>Clienti</div></div></div>
+<!--@S2-->
+      <div id="chat" class="panel shadow"><div id="ch-h"><i>b</i>Assistente</div><div id="ch-t"><svg width="26" height="26" viewBox="0 0 32 32"><path d="M21 4a12 12 0 1 0 7 19A10 10 0 0 1 21 4z" fill="#C9B16C"/></svg>00:14</div>
+        <div class="msg" id="mu"><span id="tq"></span></div>
+        <div class="msg" id="typ">sta scrivendo…</div>
+        <div class="msg" id="ma">Ecco la modifica. Controlla e conferma.</div>
+        <div id="card2"><small>SPOSTA APPUNTAMENTO</small>
+          <div class="r">Cliente<b>Giulia</b></div><div class="r">Servizio<b>Taglio</b></div><div class="r">Da<b>oggi 15:00</b></div><div class="r">A<b>domani 16:00</b></div>
+          <div class="bt"><div id="no2">Annulla</div><div id="ok2">Conferma</div></div></div>
+        <div id="saved">Salvato in agenda<div class="chk" id="chkI"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div class="finger" id="f4"></div><div class="tap" id="tp4"></div></div>
+<!--@S3-->
+<!--@S4-->
+<!--@JS-->
+/* la chat resta la stessa dalla scena 2 alla 4: la sposto nella scena 4 al cambio e cambio inquadratura */
+CFG.dotFrom='#chkI';
+const chat=$('#chat');
+RENDER.push(t=>{const dest=t>=S4T?'#r4':t>=S3T?'#r3':'#r2';if(chat.parentNode!==$(dest))$(dest).appendChild(chat);});
+
+/* S1 · si cerca nel menu che non finisce mai */
+const Q1='dove si sposta un appuntamento?';
+RENDER.push(t=>{if(t<S2T){const n=Math.max(0,Math.min(Q1.length,Math.floor((t-.3)*16)));$('#q1').textContent=Q1.slice(0,n);$('#cur').style.opacity=(Math.floor(t*3)%2)?1:0;
+  $('#mlist').style.transform=`translateY(${(-Math.max(0,t-.4)*180).toFixed(1)}px)`;}});
+[0.6,1.3,2.0].forEach((t,i)=>trema(t,i));
+tl.to('#menu',{rotation:-1.2,duration:.06,yoyo:true,repeat:5},2.0);
+tuffo(540,1160,2.35);
+
+/* S2 · lo chiedi all'assistente */
+const Q2='Sposta Giulia a domani alle 16';
+tl.fromTo('#r2',{scale:1.12},{scale:1,duration:.5,ease:'expo.out',immediateRender:false},S2T);
+tl.fromTo('#chat',{rotationX:6,rotationY:-8},{rotationX:3,rotationY:3,duration:3.2,ease:'sine.inOut',immediateRender:false},S2T);
+RENDER.push(t=>{const n=Math.max(0,Math.min(Q2.length,Math.floor((t-3.1)*20)));$('#tq').textContent=t<3.1?'':Q2.slice(0,n);$('#mu').style.opacity=t<3.05?0:1;});
+tl.fromTo('#mu',{y:20},{y:0,duration:.3,ease:'back.out(2)',immediateRender:false},3.05);
+tl.fromTo('#typ',{opacity:0},{opacity:1,duration:.2,immediateRender:false},4.9);
+tl.to('#typ',{opacity:.4,duration:.3,yoyo:true,repeat:3},5.1);
+tl.set('#r2',{transformOrigin:'540px 1000px'},5.5);tl.to('#r2',{scale:1.14,duration:.6,ease:'power2.in'},5.5);
+wave(300,980,5.5,S3T);
+
+/* S3 · a mezzanotte risponde: la scheda della modifica */
+tl.set('#typ',{opacity:0},S3T);
+tl.fromTo('#chat',{scale:.92,rotationX:10,rotationY:8},{scale:1,rotationX:4,rotationY:-3,duration:.9,ease:'expo.out',immediateRender:false},S3T);
+tl.fromTo('#ma',{opacity:0,y:20},{opacity:1,y:0,duration:.4,ease:'back.out(1.8)',immediateRender:false},6.35);
+tl.fromTo('#ch-t',{scale:1},{scale:1.18,duration:.25,yoyo:true,repeat:1,transformOrigin:'100% 50%'},6.5);
+tl.fromTo('#card2',{opacity:0,y:60,scale:.94},{opacity:1,y:0,scale:1,duration:.5,ease:'back.out(1.6)',immediateRender:false},7.2);
+tl.fromTo('#card2 .r',{opacity:0,x:-20},{opacity:1,x:0,duration:.3,stagger:.12,immediateRender:false},7.4);
+
+/* S4 · più vicini: salva solo dopo il tuo sì */
+tl.set('#chat',{transformOrigin:'540px 1300px',scale:1.1,rotationX:2,rotationY:-2,y:20},S4T);
+tl.to('#chat',{scale:1.12,rotationY:2,duration:CL-S4T-.5,ease:'sine.inOut'},S4T);
+tl.to('#ok2',{boxShadow:'0 0 0 10px rgba(201,177,108,.35)',duration:.3,yoyo:true,repeat:1},10.0);
+const OK=centerIn($('#ok2'),chat);
+tap('#f4','#tp4',OK.x,OK.y,10.7,{from:{x:OK.x-60,y:OK.y+260}});
+tl.to('#ok2',{scale:.95,backgroundColor:'#775A18',duration:.12},10.72);
+tl.to('#card2',{opacity:.35,duration:.3},11.0);
+tl.fromTo('#saved',{opacity:0,y:30},{opacity:1,y:0,duration:.4,ease:'back.out(1.8)',immediateRender:false},11.0);
+tl.to('#chkI',{backgroundColor:'#C9B16C',duration:.15},11.35);
+tl.to('#chkI path',{strokeDashoffset:0,duration:.25,ease:'power2.out'},11.35);
+tl.fromTo('#chkI',{scale:1.3},{scale:1,duration:.35,ease:'back.out(2)',immediateRender:false},11.35);

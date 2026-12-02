@@ -1,0 +1,80 @@
+<!--@ICONA-->
+<svg viewBox="0 0 40 40" fill="none" stroke="#9A3B2E" stroke-width="3" stroke-linejoin="round"><rect x="4" y="12" width="14" height="20" rx="2"/><rect x="13" y="8" width="14" height="20" rx="2"/><rect x="22" y="4" width="14" height="20" rx="2"/></svg>
+<!--@CSS-->
+/* S1 · tre agende diverse */
+.mini{position:absolute;top:1130px;width:250px;height:330px;border-radius:30px;display:flex;flex-direction:column;padding:22px;gap:12px;font-size:22px}
+#ag1{left:130px;background:#FFF6D8;transform:rotate(-5deg)}#ag2{left:415px;background:#151515;color:#F6F0E4;border-radius:40px}#ag3{left:700px;background:#fff;background-image:linear-gradient(#E3EBDF 2px,transparent 2px),linear-gradient(90deg,#E3EBDF 2px,transparent 2px);background-size:50px 40px;transform:rotate(4deg)}
+.mini b{font-size:24px}.mini i{font-style:normal;padding:8px 12px;border-radius:12px;background:rgba(0,0,0,.06)}
+#ag2 i{background:rgba(255,253,248,.14)}
+/* S2 e S4 · l'agenda unica */
+#one{left:150px;top:620px;width:780px;height:900px}
+.src{width:54px;height:54px;border-radius:16px;background:var(--porc);display:flex;align-items:center;justify-content:center;flex:none;margin-left:auto}
+.src svg{width:30px;height:30px}
+/* S3 · il calendario sul telefono */
+#ph3{left:310px;top:620px}
+#cal{position:absolute;inset:0;background:#FFFDF8;color:var(--nero)}
+#cal-h{position:absolute;left:30px;top:80px;font-size:30px;font-weight:700}
+#cal-s{position:absolute;left:30px;top:122px;font-size:20px;color:#7A705E}
+#cal-g{position:absolute;left:30px;right:24px;top:170px;bottom:30px;background-image:linear-gradient(#EFE6D3 2px,transparent 2px);background-size:100% 80px}
+.ev{position:absolute;left:70px;right:0;border-radius:14px;padding:10px 14px;font-size:20px;font-weight:650;color:#fff;opacity:0}
+.ev span{display:block;font-weight:500;opacity:.85;font-size:18px}
+.hr{position:absolute;left:0;font-size:18px;color:#A89A7E}
+<!--@S1-->
+      <div class="mini shadow" id="ag1"><b>Quaderno</b><i>9:30 Giulia</i><i>11:00 ???</i><i>15:00 Sara</i></div>
+      <div class="mini shadow" id="ag2"><b>Messaggi</b><i>«domani 11?»</i><i>«ok le 3»</i><i>«sposto?»</i></div>
+      <div class="mini shadow" id="ag3"><b>Foglio</b><i>11:00 Luca</i><i>15:00 Anna</i></div>
+<!--@S2-->
+      <div id="one2" class="panel shadow" style="left:150px;top:620px;width:780px;height:900px"><div class="ph">Oggi</div><div class="pd">un'agenda sola</div><div id="r2rows"></div></div>
+<!--@S3-->
+      <div class="phone shadow" id="ph3"><div class="screen"><div class="notch"></div>
+        <div id="cal"><div id="cal-h">Calendario</div><div id="cal-s">sincronizzato con Google Calendar</div><div id="cal-g"></div></div></div></div>
+<!--@S4-->
+      <div id="one" class="panel shadow"><div class="ph">Oggi</div><div class="pd">un'agenda sola</div><div id="r4rows"></div></div>
+<!--@EXTRA-->
+  <div class="bub" id="sb1"><div class="av">🛎</div><div><b>Al banco</b><span>Elena · 16:30</span></div></div>
+  <div class="bub" id="sb2"><div class="av">☎</div><div><b>Al telefono</b><span>Marco · 17:00</span></div></div>
+  <div class="bub" id="sb3"><div class="av">🌐</div><div><b>Online</b><span>Anna · 18:00</span></div></div>
+<!--@JS-->
+const IC={b:'<svg viewBox="0 0 40 40" fill="none" stroke="#775A18" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28h24M11 28a9 9 0 0 1 18 0M20 15v-3M17 12h6"/></svg>',
+  t:'<svg viewBox="0 0 40 40" fill="none" stroke="#775A18" stroke-width="3.2" stroke-linejoin="round"><path d="M11 6h6l3 8-4 3c2 4 5 7 9 9l3-4 8 3v6c0 2-2 4-4 4C17 35 5 23 7 10c0-2 2-4 4-4z"/></svg>',
+  o:'<svg viewBox="0 0 40 40" fill="none" stroke="#775A18" stroke-width="3.2"><circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6c-8 8-8 20 0 28M20 6c8 8 8 20 0 28"/></svg>'};
+$$('.bub .av').forEach((a,k)=>{a.innerHTML=[IC.b,IC.t,IC.o][k];a.style.background='#F4EEE2';});
+const riga=(id,h,a,n,sv,top,src,extra='')=>`<div class="lrow" id="${id}" style="top:${top}px"><div class="h">${h}</div><div class="av">${a}</div><div><span class="nm">${n}</span><span class="sv">· ${sv}</span></div><div class="src">${IC[src]}</div>${extra}</div>`;
+$('#r2rows').innerHTML=riga('x1','9:30','G','Giulia','Taglio',130,'b')+riga('x2','11:00','L','Luca','Colore',254,'t')+riga('x3','15:00','S','Sara','Piega',378,'o')+riga('x4','15:30','A','Anna','Manicure',502,'b');
+const CHK=`<div class="chk" id="chkU" style="margin-left:14px"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+$('#r4rows').innerHTML=riga('y1','11:00','L','Luca','Colore',130,'t')+riga('y2','15:00','S','Sara','Piega',254,'o')
+  +riga('y3','16:30','E','Elena','Viso',378,'b')+riga('y4','17:00','M','Marco','Barba',502,'t')+riga('y5','18:00','A','Anna','Manicure',626,'o',CHK);
+['#y3','#y4','#y5'].forEach(s=>gsap.set(s,{opacity:0}));$('#y5').classList.add('gold');
+const EV=[['9:30 · Giulia','Taglio · Banco','#775A18',0],['11:00 · Luca','Colore · Telefono','#8C7230',1.5],['15:00 · Sara','Piega · Online','#A88E46',3]];
+EV.forEach((e,k)=>{const d=document.createElement('div');d.className='ev';d.id='ev'+k;d.innerHTML=`${e[0]}<span>${e[1]}</span>`;d.style.cssText=`top:${30+e[3]*160}px;height:${100}px;background:${e[2]}`;$('#cal-g').appendChild(d);});
+['9','11','13','15'].forEach((h,k)=>{const d=document.createElement('div');d.className='hr';d.textContent=h;d.style.top=(30+k*240-12)+'px';$('#cal-g').appendChild(d);});
+CFG.dotFrom='#chkU';
+CFG.titoli={t3:[6.3,8.85]};
+
+/* S1 · tre agende che non si parlano: tremano, poi si schiacciano in una */
+[0.6,1.3,2.0].forEach((t,i)=>{trema(t,i);tl.to(['#ag1','#ag2','#ag3'],{y:-12,duration:.08,yoyo:true,repeat:1,stagger:.05},t);});
+tl.to('#ag1',{x:240,rotation:0,duration:.35,ease:'power3.in'},2.05);tl.to('#ag3',{x:-240,rotation:0,duration:.35,ease:'power3.in'},2.05);
+tl.to(['#ag1','#ag3'],{opacity:0,duration:.1},2.38);
+tuffo(540,1295,2.4);
+
+/* S2 · un'agenda sola: ogni riga dice da dove arriva */
+tl.fromTo('#r2',{scale:1.12},{scale:1,duration:.5,ease:'expo.out',immediateRender:false},S2T);
+tl.fromTo('#one2',{rotationX:6,rotationY:-8},{rotationX:3,rotationY:4,duration:3.2,ease:'sine.inOut',immediateRender:false},S2T);
+['#x1','#x2','#x3','#x4'].forEach((r,k)=>tl.fromTo(r,{opacity:0,x:k%2?60:-60},{opacity:1,x:0,duration:.35,ease:'back.out(1.6)',immediateRender:false},3.1+k*.25));
+tl.to('#one2 .src',{rotation:360,duration:.6,stagger:.08,ease:'power2.inOut'},4.9);
+tl.set('#r2',{transformOrigin:'540px 1000px'},5.45);tl.to('#r2',{scale:1.16,duration:.6,ease:'power2.in'},5.45);
+wave(540,1000,5.5,S3T);
+
+/* S3 · le stesse prenotazioni compaiono nel calendario del telefono */
+tl.fromTo('#ph3',{rotationY:12,rotationX:5,z:-60,scale:.94},{rotationY:-4,rotationX:3,z:0,scale:1,duration:3.2,ease:'sine.inOut',immediateRender:false},S3T);
+EV.forEach((e,k)=>tl.fromTo('#ev'+k,{opacity:0,x:40},{opacity:1,x:0,duration:.35,ease:'back.out(1.8)',immediateRender:false},6.6+k*.45));
+
+/* S4 · banco, telefono, online: tutto entra nella stessa agenda */
+tl.fromTo('#r4',{scale:1.04},{scale:1.08,duration:CL-S4T-.5,ease:'sine.inOut',immediateRender:false},S4T);
+tl.fromTo('#one',{rotationX:6,rotationY:-6},{rotationX:2,rotationY:3,duration:CL-S4T,ease:'sine.inOut',immediateRender:false},S4T);
+[['#sb1','#y3',10.2,{x:220,y:1700}],['#sb2','#y4',10.65,{x:860,y:1700}],['#sb3','#y5',11.1,{x:540,y:1760}]].forEach(([b,r,t,a])=>{
+  vola($(b),t-.55,t,a,()=>screenOf($(r)),{s0:.85,s1:1.5,arco:-60,r:5,fino:t+.12,ease:'power2.inOut'});
+  tl.set(r,{opacity:1},t);tl.fromTo(r,{scale:1.1},{scale:1,duration:.35,ease:'back.out(2)',immediateRender:false},t);});
+tl.to('#chkU',{backgroundColor:'#C9B16C',duration:.15},11.5);
+tl.to('#chkU path',{strokeDashoffset:0,duration:.25,ease:'power2.out'},11.5);
+tl.fromTo('#chkU',{scale:1.3},{scale:1,duration:.35,ease:'back.out(2)',immediateRender:false},11.5);

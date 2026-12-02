@@ -42,3 +42,11 @@ Attenzione: id unici nella pagina (nello spot 50 `#r2`/`#r3` erano sia i conteni
   `51-prova-personaggio-20s/sorgente/index.html` (oggetti `G`, `POSE`, `CAM` e funzione `drawGuy`).
 - Durata diversa da 15 s: `"durata"` e `"chiusura_inizio"` in `spot.json`; `audio.py` allunga la musica ripetendo le ultime
   4 battute e scrive i file con `_<durata>s_`. `controlli.py` e `spot.py` restano tarati su 15 s (non usarli per questi spot).
+
+## Ossatura E «Annuncio» (26/11, spot 52–61)
+Cartello «Cerchiamo…» appeso con puntina d'oro (idea da un annuncio Treatwell, solo l'idea). Per gli spot 53–61 la pagina si genera:
+`python3 strumenti/motion/annuncio.py <spot>` unisce `annuncio-base.html` (cartello dalla scena 1 di `spot.json`, titoli delle scene 2–4,
+chiusura, aiuti `tap()`, `wave()`, `vola()`, `tuffo()`, `trema()`) con `<spot>/sorgente/scena.html` (icona, CSS, contenuti di S1–S4,
+EXTRA e JS della scena, divisi da marcatori `<!--@NOME-->`). Non si modifica `index.html` a mano. Tempi fissi: S2 2,85 · S3 6,1 · S4 9,5 · chiusura 12,85;
+voci 0,05 · 2,95 · 6,30 · 9,80. `CFG.dotFrom` = la spunta da cui parte il punto d'oro. Lo spot 52 è stato scritto a mano prima del modello.
+Voci: `python3 strumenti/voci-cli.py <spot> [<spot> …]` sul PC (vedi il file).

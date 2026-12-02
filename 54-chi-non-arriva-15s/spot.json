@@ -1,0 +1,47 @@
+{
+  "numero": 54,
+  "nome": "chi-non-arriva",
+  "titolo": "Chi non arriva",
+  "ossatura": "E",
+  "stile": "motion",
+  "tema": "chiaro",
+  "versione": 1,
+  "funzione": "promemoria email 24 h prima, acconto online (con Stripe collegato), lista d'attesa con notifica sull'app (COSA-GESTIAMO 2)",
+  "note": "26/11: lotto E «Annuncio» (52–61), cartello «Cerchiamo…»; stile Motion causa → effetto. Voci con strumenti/voci-cli.py.",
+  "scene": [
+    {
+      "schermo": [
+        "Cerchiamo",
+        "chi aspetta",
+        "chi non arriva"
+      ],
+      "voce": "Cerchiamo chi aspetta chi non arriva.",
+      "voce_inizio": 0.05
+    },
+    {
+      "schermo": [
+        "Il promemoria",
+        "parte da solo"
+      ],
+      "voce": "Con Beaflow, parte il promemoria.",
+      "voce_inizio": 2.95
+    },
+    {
+      "schermo": [
+        "Acconto online,",
+        "se vuoi"
+      ],
+      "voce": "E chiedi un acconto online, se vuoi.",
+      "voce_inizio": 6.3
+    },
+    {
+      "schermo": [
+        "Disdice? Il posto",
+        "si riempie"
+      ],
+      "voce": "Se disdice, avvisa chi è in attesa.",
+      "voce_inizio": 9.8
+    }
+  ],
+  "dati": {}
+}

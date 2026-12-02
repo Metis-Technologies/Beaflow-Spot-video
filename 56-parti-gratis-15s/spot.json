@@ -1,0 +1,47 @@
+{
+  "numero": 56,
+  "nome": "parti-gratis",
+  "titolo": "Parti gratis",
+  "ossatura": "E",
+  "stile": "motion",
+  "tema": "chiaro",
+  "versione": 1,
+  "funzione": "piano Free: una sede, due operatori, 0 €, assistente IA compreso (COSA-GESTIAMO 10)",
+  "note": "26/11: lotto E «Annuncio» (52–61), cartello «Cerchiamo…»; stile Motion causa → effetto. Voci con strumenti/voci-cli.py.",
+  "scene": [
+    {
+      "schermo": [
+        "Cerchiamo",
+        "chi vuole",
+        "partire gratis"
+      ],
+      "voce": "Cerchiamo chi vuole partire gratis.",
+      "voce_inizio": 0.05
+    },
+    {
+      "schermo": [
+        "Il piano",
+        "Free"
+      ],
+      "voce": "Con Beaflow c'è il piano gratuito.",
+      "voce_inizio": 2.95
+    },
+    {
+      "schermo": [
+        "Una sede,",
+        "due operatori"
+      ],
+      "voce": "Una sede e due operatori.",
+      "voce_inizio": 6.3
+    },
+    {
+      "schermo": [
+        "Assistente IA",
+        "compreso"
+      ],
+      "voce": "E l'assistente, già compreso.",
+      "voce_inizio": 9.8
+    }
+  ],
+  "dati": {}
+}

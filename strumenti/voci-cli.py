@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Voci di uno spot con la CLI di Higgsfield, sul PC (26/11: alternativa al connettore, quando non carica gli strumenti).
 
-  python3 strumenti/voci-cli.py <cartella-spot> [--rifai] [--solo 2,4] [--prova]
+  python3 strumenti/voci-cli.py <cartella-spot> [<altra-cartella> …] [--rifai] [--solo 2,4] [--prova] [--recupera]
 
 Legge le frasi da <spot>/spot.json e le genera con elevenlabs_v4, voce Harrison, una alla volta;
 le salva in <spot>/audio/line1.mp3 … (la chiusura comune non serve: è in comune/voce/chiusura.mp3).
@@ -87,12 +87,19 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not args: sys.exit(__doc__)
     if not shutil.which("higgsfield"): sys.exit("ERRORE: manca la CLI: npm i -g @higgsfield/cli && higgsfield auth login")
-    d = Path(args[0]).resolve(); s = json.loads((d / "spot.json").read_text(encoding="utf-8"))
     solo = sys.argv[sys.argv.index("--solo") + 1] if "--solo" in sys.argv else None
+    if solo in args: args.remove(solo)
+    for cartella in args: spot(Path(cartella).resolve(), solo)
+    print("Fatto. Dillo a Claude: prende le clip da audio/ e fa il mix.")
+
+
+def spot(d, solo):
+    print(f"== {d.name}")
+    s = json.loads((d / "spot.json").read_text(encoding="utf-8"))
     scelte = {int(x) for x in solo.split(",")} if solo else None
     frasi = [(i, sc["voce"]) for i, sc in enumerate(s["scene"], 1) if not scelte or i in scelte]
     (d / "audio").mkdir(exist_ok=True)
-    if "--recupera" in sys.argv: recupera(d, frasi)
+    if "--recupera" in sys.argv: recupera(d, frasi); return
     else:
         fmt = trova_formato(frasi[0][1])
         if "--prova" in sys.argv: return
@@ -114,7 +121,6 @@ def main():
         if f.exists(): impronte.setdefault(hashlib.md5(f.read_bytes()).hexdigest(), []).append(f.name)
     for v in impronte.values():
         if len(v) > 1: print("ATTENZIONE: file identici " + ", ".join(v) + ": non sono le frasi giuste")
-    print("Fatto. Dillo a Claude: prende le clip da audio/ e fa il mix.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,111 @@
+<!--@ICONA-->
+<svg viewBox="0 0 40 40" fill="none" stroke="#9A3B2E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="9" width="28" height="25" rx="4"/><path d="M6 16h28M13 5v7M27 5v7"/><rect x="13" y="21" width="14" height="8" rx="2" stroke-dasharray="3 3"/></svg>
+<!--@CSS-->
+/* S1 · l'agenda di domani, con i buchi */
+#mini{left:190px;top:1100px;width:700px;height:560px}
+#mini .ph{font-size:38px;top:30px;left:36px}#mini .pd{top:42px;right:36px;font-size:24px}
+#mini .lrow,#mini .free{height:90px;left:24px;right:24px}
+/* S2 · il profilo con «Prenota» */
+#ph2{left:310px;top:640px}
+#prof{position:absolute;inset:0;background:#FFFDF8;color:var(--nero)}
+#pf-av{position:absolute;left:36px;top:100px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#EBDFC8,#C9B16C);display:flex;align-items:center;justify-content:center;font-family:"Fraunces",serif;font-size:52px;font-weight:600;color:#fff}
+#pf-n{position:absolute;left:190px;top:118px;font-size:34px;font-weight:700}
+#pf-b{position:absolute;left:190px;top:166px;font-size:24px;color:#7A705E;line-height:1.35}
+#pf-go{position:absolute;left:36px;right:36px;top:270px;height:84px;border-radius:24px;background:var(--nero);color:#fff;font-size:32px;font-weight:650;display:flex;align-items:center;justify-content:center;gap:12px}
+#pf-g{position:absolute;left:36px;right:36px;top:390px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#pf-g i{display:block;height:128px;border-radius:12px;background:linear-gradient(160deg,#EBDFC8,#D9C6A0)}
+#pf-g i:nth-child(2n){background:linear-gradient(160deg,#F4EEE2,#E2D3B5)}#pf-g i:nth-child(3n){background:linear-gradient(160deg,#D8C39A,#B8995C)}
+/* S3 · pagina di prenotazione la sera */
+#bk{left:150px;top:600px;width:780px;height:960px}
+#bk-st{position:absolute;left:44px;top:30px;font-size:26px;font-weight:650;color:#4A4234;font-variant-numeric:tabular-nums}
+#bk-mo{position:absolute;right:44px;top:28px;width:32px;height:32px}
+#bk .ph{top:92px}#bk-s{position:absolute;left:44px;top:150px;font-size:27px;color:#7A705E}
+#svc{position:absolute;left:44px;right:44px;top:220px;height:104px;border-radius:26px;background:#F4EEE2;display:flex;align-items:center;justify-content:space-between;padding:0 28px;font-size:30px;font-weight:600}
+#svc span{font-size:26px;color:#7A705E;font-weight:500}
+.dch{position:absolute;top:356px;height:64px;padding:0 26px;border-radius:32px;font-size:27px;font-weight:600;display:flex;align-items:center;background:#F4EEE2;color:#4A4234}
+#dch2{background:var(--nero);color:#fff}
+#bk-o{position:absolute;left:44px;top:450px;font-size:26px;color:#7A705E}
+#go{left:44px;right:44px;bottom:44px}#go .ok{position:absolute;opacity:0}
+/* S4 · l'agenda che si riempie */
+#ag{left:150px;top:620px;width:780px;height:900px}
+<!--@S1-->
+      <div id="mini" class="panel shadow"><div class="ph">Domani</div><div class="pd">mercoledì</div><div id="mrows"></div></div>
+<!--@S2-->
+      <div class="phone shadow" id="ph2"><div class="screen"><div class="notch"></div>
+        <div id="prof"><div id="pf-av">SA</div><div id="pf-n">Studio Aurora</div><div id="pf-b">Taglio · Colore · Unghie<br>Via Roma 12</div>
+          <div id="pf-go"><svg width="30" height="30" viewBox="0 0 40 40" fill="none" stroke="#C9B16C" stroke-width="3.4" stroke-linecap="round"><rect x="6" y="9" width="28" height="25" rx="4"/><path d="M6 16h28M13 5v7M27 5v7"/></svg>Prenota</div>
+          <div id="pf-g"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="finger lt" id="f2"></div><div class="tap" id="tp2"></div></div></div>
+<!--@S3-->
+      <div id="bk" class="panel shadow">
+        <div id="bk-st">22:15</div><svg id="bk-mo" viewBox="0 0 32 32"><path d="M21 4a12 12 0 1 0 7 19A10 10 0 0 1 21 4z" fill="#C9B16C"/></svg>
+        <div class="ph">Prenota</div><div id="bk-s">Studio Aurora</div>
+        <div id="svc">Piega<span>45 min</span></div>
+        <div class="dch" style="left:44px">Oggi</div><div class="dch" id="dch2" style="left:170px">Domani</div>
+        <div id="bk-o">Orari liberi</div><div id="slots"></div>
+        <div id="go" class="btn"><span class="t">Prenota</span><span class="ok">Richiesta inviata ✓</span></div>
+        <div class="finger" id="f3"></div><div class="tap" id="tp3"></div>
+      </div>
+<!--@S4-->
+      <div id="ag" class="panel shadow"><div class="ph">Domani</div><div class="pd">mercoledì</div><div id="arows"></div></div>
+<!--@EXTRA-->
+  <div class="dark" id="nb"><div class="ic"><svg width="44" height="44" viewBox="0 0 40 40"><path d="M10 21l7 7 14-15" fill="none" stroke="#C9B16C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div><b>Nuova prenotazione</b><span>Elena · Piega · domani 15:00</span></div></div>
+  <div class="bub" id="pb1"><div class="av">L</div><div><b>Luca</b><span>Colore · 10:30</span></div></div>
+  <div class="bub" id="pb2"><div class="av">A</div><div><b>Anna</b><span>Manicure · 17:00</span></div></div>
+<!--@JS-->
+/* dati dimostrativi */
+const riga=(id,h,a,n,sv,top,extra='')=>`<div class="lrow" id="${id}" style="top:${top}px"><div class="h">${h}</div><div class="av">${a}</div><div><span class="nm">${n}</span><span class="sv">· ${sv}</span></div>${extra}</div>`;
+const buco=(id,h,top)=>`<div class="free" id="${id}" style="top:${top}px"><div class="h">${h}</div><div>libero</div></div>`;
+$('#mrows').innerHTML=riga('m1','9:30','G','Giulia','Taglio',100)+buco('mf1','10:30',204)+buco('mf2','15:00',308)+riga('m2','16:30','M','Marco','Barba',412);
+const SL=[['9:30',0,0],['10:30',1,0],['15:00',2,0],['17:00',0,1],['17:30',1,1],['18:00',2,1]];
+SL.forEach((s,k)=>{const d=document.createElement('div');d.className='chip';d.id='sl'+k;d.textContent=s[0];d.style.cssText=`left:${44+s[1]*234}px;top:${500+s[2]*106}px;width:212px`;$('#slots').appendChild(d);});
+const CHK=`<div class="chk" id="chkA"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+$('#arows').innerHTML=riga('a1','9:30','G','Giulia','Taglio',130)+buco('af1','10:30',254)+riga('a1b','10:30','L','Luca','Colore',254)
+  +buco('af2','15:00',378)+`<div class="ring" id="ringA" style="top:366px"></div>`+riga('a2','15:00','E','Elena','Piega',378,`<div class="pill">alle 22:15</div>`+CHK)
+  +riga('a3','16:30','M','Marco','Barba',502)+buco('af3','17:00',626)+riga('a3b','17:00','A','Anna','Manicure',626);
+['#a1b','#a2','#a3b'].forEach(s=>gsap.set(s,{opacity:0}));$('#a2').classList.add('gold');
+CFG.dotFrom='#chkA';
+
+/* S1 · i buchi lampeggiano a ogni battito; la camera entra nel buco delle 15:00 */
+[0.6,1.3,2.0].forEach((t,i)=>{tl.to(['#mf1','#mf2'],{borderColor:'#C9B16C',backgroundColor:'rgba(201,177,108,.12)',duration:.12,yoyo:true,repeat:1},t);trema(t+.05,i);});
+tuffo(540,1100+308+45,2.35);
+
+/* S2 · il profilo: tocco su «Prenota» */
+tl.fromTo('#r2',{scale:1.12},{scale:1,duration:.5,ease:'expo.out',immediateRender:false},S2T);
+tl.fromTo('#ph2',{rotationY:12,rotationX:5,z:-60},{rotationY:-4,rotationX:3,z:0,duration:3.2,ease:'sine.inOut',immediateRender:false},S2T);
+tl.fromTo('#pf-g i',{opacity:0,scale:.8},{opacity:1,scale:1,duration:.3,stagger:.04,ease:'back.out(1.8)',immediateRender:false},S2T+.2);
+const GO2=centerIn($('#pf-go'),$('#ph2 .screen'));
+tl.to('#pf-go',{boxShadow:'0 0 0 10px rgba(201,177,108,.35)',duration:.3,yoyo:true,repeat:3},3.9);
+tap('#f2','#tp2',GO2.x,GO2.y,5.42,{from:{x:GO2.x+80,y:GO2.y+300}});
+tl.to('#pf-go',{scale:.95,duration:.09,yoyo:true,repeat:1},5.42);
+tl.set('#r2',{transformOrigin:`${310+16+GO2.x}px ${640+16+GO2.y}px`},5.45);tl.to('#r2',{scale:1.18,duration:.6,ease:'power2.in'},5.45);
+wave(310+16+GO2.x,640+16+GO2.y,5.5,S3T);
+
+/* S3 · la sera: sceglie le 15:00 e prenota; la richiesta sale dal bottone */
+tl.fromTo('#bk',{scale:.9,rotationX:10,rotationY:-8,z:-120},{scale:1,rotationX:5,rotationY:4,z:0,duration:.9,ease:'expo.out',immediateRender:false},S3T);
+tl.to('#bk',{rotationX:3,rotationY:-3,duration:2.5,ease:'sine.inOut'},S3T+.9);
+SL.forEach((s,k)=>tl.fromTo('#sl'+k,{opacity:0,y:20},{opacity:1,y:0,duration:.3,ease:'back.out(1.8)',immediateRender:false},S3T+.25+k*.05));
+const P15={x:44+2*234+106,y:500+42},PGO={x:390,y:960-44-60};
+tap('#f3','#tp3',P15.x,P15.y,7.32,{from:{x:600,y:820}});
+tl.to('#sl2',{backgroundColor:'#775A18',color:'#fff',duration:.15},7.34);
+tl.fromTo('#sl2',{scale:.92},{scale:1,duration:.35,ease:'back.out(2.5)',immediateRender:false},7.34);
+tap('#f3','#tp3',PGO.x,PGO.y,8.05,{from:P15});
+tl.to('#go .t',{opacity:0,duration:.12},8.1);tl.to('#go',{backgroundColor:'#775A18',duration:.2},8.1);
+tl.fromTo('#go .ok',{opacity:0,y:16},{opacity:1,y:0,duration:.3,ease:'back.out(2)',immediateRender:false},8.15);
+vola($('#nb'),8.7,9.15,{x:540,y:1460},{x:540,y:560},{s0:.55,s1:1,arco:-40,r:2,fino:S4T,prima:0});
+/* S4 · cade nelle 15:00, poi gli altri buchi si riempiono */
+const IMP=S4T+.36;
+tl.fromTo('#r4',{scale:1.04},{scale:1.08,duration:CL-S4T-.5,ease:'sine.inOut',immediateRender:false},S4T);
+tl.fromTo('#ag',{rotationX:6,rotationY:-6},{rotationX:2,rotationY:3,duration:CL-S4T,ease:'sine.inOut',immediateRender:false},S4T);
+vola($('#nb'),S4T,IMP,{x:540,y:560},()=>screenOf($('#af2')),{s0:1,s1:.98,arco:-30,r:-3,fino:IMP+.12,ease:'power2.in'});
+tl.set('#a2',{opacity:1},IMP);tl.set('#af2',{opacity:0},IMP);
+tl.fromTo('#a2',{scale:1.12},{scale:1,duration:.4,ease:'back.out(2.2)',immediateRender:false},IMP);
+tl.fromTo('#ringA',{opacity:1,scale:.97},{opacity:0,scale:1.1,duration:.6,ease:'power2.out',immediateRender:false},IMP);
+tl.to('#ag',{y:10,duration:.06,yoyo:true,repeat:1,ease:'power2.out'},IMP);
+[['#pb1','#af1','#a1b',10.55],['#pb2','#af3','#a3b',10.95]].forEach(([b,f,r,t])=>{
+  vola($(b),t-.5,t,{x:b==='#pb1'?250:830,y:520},()=>screenOf($(f)),{s0:.8,s1:1.3,arco:-80,r:6,fino:t+.12,ease:'power2.in'});
+  tl.set(r,{opacity:1},t);tl.set(f,{opacity:0},t);tl.fromTo(r,{scale:1.1},{scale:1,duration:.35,ease:'back.out(2)',immediateRender:false},t);});
+tl.to('#chkA',{backgroundColor:'#C9B16C',duration:.15},11.5);
+tl.to('#chkA path',{strokeDashoffset:0,duration:.25,ease:'power2.out'},11.5);
+tl.fromTo('#chkA',{scale:1.3},{scale:1,duration:.35,ease:'back.out(2)',immediateRender:false},11.5);

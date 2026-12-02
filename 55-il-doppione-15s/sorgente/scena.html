@@ -1,0 +1,106 @@
+<!--@ICONA-->
+<svg viewBox="0 0 40 40" fill="none" stroke="#9A3B2E" stroke-width="3" stroke-linejoin="round"><rect x="5" y="9" width="20" height="14" rx="3"/><rect x="15" y="17" width="20" height="14" rx="3"/></svg>
+<!--@CSS-->
+/* S1 · due appuntamenti alla stessa ora */
+.ap{position:absolute;top:1200px;width:380px;height:150px;border-radius:34px;background:var(--porc);display:flex;align-items:center;gap:18px;padding:0 24px}
+.ap .h{font-size:30px;font-weight:700;color:#4A4234;font-variant-numeric:tabular-nums}
+.ap b{display:block;font-size:30px}.ap span{display:block;font-size:24px;color:#7A705E}
+#apL{left:110px}#apR{left:590px}
+#boom{position:absolute;left:540px;top:1275px;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;border:8px solid var(--rosso);opacity:0}
+/* S2 · l'agenda con il conflitto */
+#ag2{left:150px;top:660px;width:780px;height:820px}
+.cf{position:absolute;left:30px;right:30px;height:104px;border-radius:26px;background:#F4EEE2;display:flex;align-items:center;gap:20px;padding:0 22px}
+#warn{position:absolute;left:30px;right:30px;top:226px;height:220px;border-radius:30px;border:4px solid var(--rosso);opacity:0}
+#wtag{position:absolute;right:46px;top:206px;padding:8px 18px;border-radius:18px;background:var(--rosso);color:#fff;font-size:22px;font-weight:700;opacity:0}
+/* S3 · la prenotazione online: occupato, prossimi liberi */
+#bk{left:150px;top:600px;width:780px;height:960px}
+#bk .ph{top:44px}#bk-s{position:absolute;left:44px;top:110px;font-size:27px;color:#7A705E}
+#bk-o{position:absolute;left:44px;top:190px;font-size:26px;color:#7A705E}
+.chip.busy{background:#F1E4DF;color:#B08A80;text-decoration:line-through}
+#sug{position:absolute;left:44px;right:44px;top:520px;font-size:26px;color:var(--ottone);font-weight:600;opacity:0}
+#go{left:44px;right:44px;bottom:44px}#go .ok{position:absolute;opacity:0}
+/* S4 · al banco */
+#banco{left:150px;top:620px;width:780px;height:900px}
+.fld{position:absolute;left:44px;right:44px;height:100px;border-radius:24px;border:3px solid #EFE6D3;display:flex;align-items:center;padding:0 24px;font-size:28px;color:#7A705E}
+.fld b{margin-left:auto;color:var(--nero);font-size:30px;font-variant-numeric:tabular-nums}
+#err{position:absolute;left:44px;top:370px;font-size:25px;font-weight:700;color:var(--rosso);opacity:0}
+<!--@S1-->
+      <div class="ap shadow" id="apL"><div class="h">10:30</div><div class="av">G</div><div><b>Giulia</b><span>Taglio</span></div></div>
+      <div class="ap shadow" id="apR"><div class="h">10:30</div><div class="av">M</div><div><b>Marco</b><span>Barba</span></div></div>
+      <div id="boom"></div>
+<!--@S2-->
+      <div id="ag2" class="panel shadow"><div class="ph">Oggi</div><div class="pd">giovedì</div>
+        <div class="cf" style="top:130px"><div class="h" style="width:96px;font-size:28px;font-weight:650;color:#4A4234">9:30</div><div class="av">A</div><div><span class="nm" style="font-size:29px;font-weight:600">Anna</span><span class="sv" style="font-size:26px;color:#7A705E"> · Piega</span></div></div>
+        <div id="warn"></div><div id="wtag">Stesso orario</div>
+        <div class="cf" id="cfA" style="top:240px"><div style="width:96px;font-size:28px;font-weight:650;color:#4A4234">10:30</div><div class="av">G</div><div style="font-size:29px;font-weight:600">Giulia <span style="font-size:26px;color:#7A705E;font-weight:400">· Taglio</span></div></div>
+        <div class="cf" id="cfB" style="top:330px"><div style="width:96px;font-size:28px;font-weight:650;color:#4A4234">10:30</div><div class="av">M</div><div style="font-size:29px;font-weight:600">Marco <span style="font-size:26px;color:#7A705E;font-weight:400">· Barba</span></div></div>
+        <div class="cf" style="top:480px"><div style="width:96px;font-size:28px;font-weight:650;color:#4A4234">12:00</div><div class="av">E</div><div style="font-size:29px;font-weight:600">Elena <span style="font-size:26px;color:#7A705E;font-weight:400">· Manicure</span></div></div>
+      </div>
+<!--@S3-->
+      <div id="bk" class="panel shadow"><div class="ph">Prenota</div><div id="bk-s">Barba · oggi</div><div id="bk-o">Orari</div><div id="slots"></div>
+        <div id="sug">10:30 è occupato · liberi vicini: 11:00, 11:30</div>
+        <div id="go" class="btn"><span class="t">Prenota</span><span class="ok">Richiesta inviata ✓</span></div>
+        <div class="finger" id="f3"></div><div class="tap" id="tp3"></div></div>
+<!--@S4-->
+      <div id="banco" class="panel shadow"><div class="ph">Nuovo appuntamento</div>
+        <div class="fld" style="top:130px">Cliente<b>Marco</b></div>
+        <div class="fld" id="fo" style="top:250px">Ora<b id="fob">10:30</b></div>
+        <div id="err">Orario occupato · scegli 11:00</div>
+        <div id="mini"></div>
+        <div class="finger" id="f4"></div><div class="tap" id="tp4"></div></div>
+<!--@JS-->
+const SL=[['9:30',0,0,1],['10:00',1,0,1],['10:30',2,0,1],['11:00',0,1,0],['11:30',1,1,0],['12:30',2,1,0]];
+SL.forEach((s,k)=>{const d=document.createElement('div');d.className='chip'+(s[3]?' busy':'');d.id='sl'+k;d.textContent=s[0];d.style.cssText=`left:${44+s[1]*234}px;top:${250+s[2]*106}px;width:212px`;$('#slots').appendChild(d);});
+const riga=(id,h,a,n,sv,top,extra='')=>`<div class="lrow" id="${id}" style="top:${top}px"><div class="h">${h}</div><div class="av">${a}</div><div><span class="nm">${n}</span><span class="sv">· ${sv}</span></div>${extra}</div>`;
+const CHK=`<div class="chk" id="chkD" style="margin-left:auto"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+$('#mini').innerHTML=riga('m1','10:30','G','Giulia','Taglio',470)+`<div class="ring" id="ringD" style="top:582px"></div>`+riga('m2','11:00','M','Marco','Barba',594,CHK);
+gsap.set('#m2',{opacity:0});$('#m2').classList.add('gold');
+CFG.dotFrom='#chkD';
+
+/* S1 · i due appuntamenti si avvicinano a ogni battito e si scontrano */
+[0.6,1.3].forEach((t,i)=>{tl.to('#apL',{x:'+=60',duration:.25,ease:'power2.out'},t);tl.to('#apR',{x:'-=60',duration:.25,ease:'power2.out'},t);trema(t,i);});
+tl.to('#apL',{x:'+=100',rotation:4,duration:.22,ease:'power3.in'},1.95);tl.to('#apR',{x:'-=100',rotation:-4,duration:.22,ease:'power3.in'},1.95);
+tl.fromTo('#boom',{opacity:1,scale:.3},{opacity:0,scale:1.6,duration:.5,ease:'power2.out',immediateRender:false},2.17);
+tl.to(['#apL','#apR'],{y:-8,duration:.05,yoyo:true,repeat:3},2.17);trema(2.17,1);
+tuffo(540,1275,2.35);
+
+/* S2 · nell'agenda due clienti nello stesso posto */
+tl.fromTo('#r2',{scale:1.12},{scale:1,duration:.5,ease:'expo.out',immediateRender:false},S2T);
+tl.fromTo('#ag2',{rotationX:6,rotationY:-8},{rotationX:3,rotationY:4,duration:3.2,ease:'sine.inOut',immediateRender:false},S2T);
+tl.fromTo('#cfB',{y:-90,opacity:0},{y:0,opacity:1,duration:.35,ease:'back.out(1.6)',immediateRender:false},3.2);
+tl.to('#warn',{opacity:1,duration:.2},3.55);tl.fromTo('#wtag',{opacity:0,y:10},{opacity:1,y:0,duration:.3,ease:'back.out(2)',immediateRender:false},3.6);
+tl.to(['#cfA','#cfB'],{x:8,duration:.05,yoyo:true,repeat:7},3.6);tl.to(['#cfA','#cfB'],{x:-8,duration:.05,yoyo:true,repeat:7},4.6);
+tl.to('#warn',{borderColor:'#C9B16C',duration:.25},5.35);tl.to('#wtag',{backgroundColor:'#775A18',duration:.25},5.35);
+tl.to('#cfB',{y:-90,opacity:0,duration:.3,ease:'power2.in'},5.4);
+tl.set('#r2',{transformOrigin:'540px 996px'},5.45);tl.to('#r2',{scale:1.18,duration:.6,ease:'power2.in'},5.45);
+wave(540,996,5.5,S3T);
+
+/* S3 · online: le 10:30 sono occupate, propone le vicine */
+tl.fromTo('#bk',{scale:.9,rotationX:10,rotationY:-8,z:-120},{scale:1,rotationX:5,rotationY:4,z:0,duration:.9,ease:'expo.out',immediateRender:false},S3T);
+tl.to('#bk',{rotationX:3,rotationY:-3,duration:2.5,ease:'sine.inOut'},S3T+.9);
+SL.forEach((s,k)=>tl.fromTo('#sl'+k,{opacity:0,y:20},{opacity:1,y:0,duration:.3,ease:'back.out(1.8)',immediateRender:false},S3T+.25+k*.05));
+const P1030={x:44+2*234+106,y:250+42},P11={x:44+106,y:356+42},PGO={x:390,y:960-44-60};
+tap('#f3','#tp3',P1030.x,P1030.y,6.95,{from:{x:600,y:800}});
+tl.to('#sl2',{x:10,duration:.05,yoyo:true,repeat:5},6.97);tl.to('#sug',{opacity:1,duration:.3},7.05);
+tl.to(['#sl3','#sl4'],{backgroundColor:'#EADFC6',duration:.2,yoyo:true,repeat:1},7.1);
+tap('#f3','#tp3',P11.x,P11.y,7.7,{from:P1030});
+tl.to('#sl3',{backgroundColor:'#775A18',color:'#fff',duration:.15},7.72);
+tl.fromTo('#sl3',{scale:.92},{scale:1,duration:.35,ease:'back.out(2.5)',immediateRender:false},7.72);
+tap('#f3','#tp3',PGO.x,PGO.y,8.35,{from:P11});
+tl.to('#go .t',{opacity:0,duration:.12},8.4);tl.to('#go',{backgroundColor:'#775A18',duration:.2},8.4);
+tl.fromTo('#go .ok',{opacity:0,y:16},{opacity:1,y:0,duration:.3,ease:'back.out(2)',immediateRender:false},8.45);
+
+/* S4 · al banco: anche a mano le 10:30 non passano */
+tl.fromTo('#r4',{scale:1.04},{scale:1.08,duration:CL-S4T-.5,ease:'sine.inOut',immediateRender:false},S4T);
+tl.fromTo('#banco',{rotationX:6,rotationY:-6},{rotationX:2,rotationY:3,duration:CL-S4T,ease:'sine.inOut',immediateRender:false},S4T);
+tl.fromTo('#m1',{opacity:0,y:20},{opacity:1,y:0,duration:.3,immediateRender:false},S4T+.1);
+tl.to('#fo',{borderColor:'#9A3B2E',duration:.15},10.0);tl.to('#fo',{x:12,duration:.05,yoyo:true,repeat:5},10.0);
+tl.to('#err',{opacity:1,duration:.25},10.05);
+const FO={x:44+346,y:250+50};
+tap('#f4','#tp4',FO.x,FO.y,10.75,{from:{x:560,y:700}});
+tl.set('#fob',{textContent:'11:00'},10.8);tl.to('#fo',{borderColor:'#C9B16C',duration:.2},10.8);tl.to('#err',{opacity:0,duration:.2},10.8);
+tl.set('#m2',{opacity:1},11.15);tl.fromTo('#m2',{scale:1.12,y:-40},{scale:1,y:0,duration:.4,ease:'back.out(2.2)',immediateRender:false},11.15);
+tl.fromTo('#ringD',{opacity:1,scale:.97},{opacity:0,scale:1.1,duration:.6,ease:'power2.out',immediateRender:false},11.2);
+tl.to('#chkD',{backgroundColor:'#C9B16C',duration:.15},11.6);
+tl.to('#chkD path',{strokeDashoffset:0,duration:.25,ease:'power2.out'},11.6);
+tl.fromTo('#chkD',{scale:1.3},{scale:1,duration:.35,ease:'back.out(2)',immediateRender:false},11.6);

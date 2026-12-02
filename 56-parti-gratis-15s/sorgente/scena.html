@@ -1,0 +1,86 @@
+<!--@ICONA-->
+<svg viewBox="0 0 40 40" fill="none" stroke="#9A3B2E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M21 5h12v12L18 32 6 20z"/><circle cx="27" cy="11" r="2.5"/></svg>
+<!--@CSS-->
+/* S1 · il cartellino «0 €» appeso */
+#tagw{position:absolute;left:540px;top:1060px;width:0;height:0}
+#str{position:absolute;left:-2px;top:0;width:4px;height:150px;background:#C9B16C;transform-origin:50% 0}
+#tag{position:absolute;left:-170px;top:140px;width:340px;height:300px;border-radius:40px 40px 48px 48px;background:var(--porc);display:flex;flex-direction:column;align-items:center;justify-content:center;transform-origin:50% -140px}
+#tag b{font-family:"Fraunces",serif;font-size:130px;font-weight:600;color:var(--ottone);line-height:1}
+#tag span{font-size:28px;font-weight:600;color:#7A705E;margin-top:8px}
+#tag i{position:absolute;top:24px;width:26px;height:26px;border-radius:50%;border:4px solid #D9CBAE}
+/* S2–S4 · il piano Free */
+#plan{left:150px;top:620px;width:780px;height:900px}
+#pl-n{position:absolute;left:44px;top:44px;font-size:34px;font-weight:700;letter-spacing:.16em;color:var(--ottone)}
+#pl-p{position:absolute;left:44px;top:96px;font-family:"Fraunces",serif;font-size:150px;font-weight:600;line-height:1;color:var(--nero)}
+#pl-s{position:absolute;left:330px;top:178px;font-size:32px;color:#7A705E}
+#pl-go{left:44px;right:44px;top:300px}
+#pl-go .ok{position:absolute;opacity:0}
+.ft{position:absolute;left:44px;right:44px;height:110px;border-radius:26px;background:#F4EEE2;display:flex;align-items:center;gap:22px;padding:0 24px;font-size:32px;font-weight:600;opacity:0}
+.ft .ico{width:64px;height:64px;border-radius:18px;background:var(--porc);display:flex;align-items:center;justify-content:center;flex:none}
+.ft .chk{margin-left:auto;background:#C9B16C}.ft .chk path{stroke-dashoffset:0}
+#ft3 .chk{background:rgba(119,90,24,.2)}#ft3 .chk path{stroke-dashoffset:40}
+.ops{display:flex;margin-left:6px}.ops .av{width:54px;height:54px;font-size:24px;border:3px solid #F4EEE2;margin-left:-12px}
+#ai{position:absolute;left:44px;right:44px;top:470px;height:210px;border-radius:30px;background:#151311;color:#F6F0E4;padding:24px 26px;opacity:0}
+#ai .q{display:inline-block;padding:14px 20px;border-radius:22px;background:rgba(255,253,248,.12);font-size:26px;margin-top:4px}
+#ai .a{display:block;width:max-content;margin:14px 0 0 auto;padding:14px 20px;border-radius:22px;background:#C9B16C;color:var(--nero);font-size:26px;font-weight:600}
+#ai small{font-size:22px;color:#CFC4AC;letter-spacing:.08em}
+<!--@S1-->
+      <div id="tagw"><div id="str"></div><div id="tag" class="shadow"><i></i><b>0 €</b><span>al mese</span></div></div>
+<!--@S2-->
+      <div id="plan2" class="panel shadow" style="left:150px;top:620px;width:780px;height:900px">
+        <div id="pl-n">PIANO FREE</div><div id="pl-p">0 €</div><div id="pl-s">per sempre</div>
+        <div id="pl-go" class="btn"><span class="t">Inizia con Free</span><span class="ok">Iniziato ✓</span></div>
+        <div class="finger" id="f2"></div><div class="tap" id="tp2"></div></div>
+<!--@S3-->
+      <div id="plan3" class="panel shadow" style="left:150px;top:620px;width:780px;height:900px">
+        <div class="ph">Il tuo piano Free</div><div class="pd">0 €</div>
+        <div class="ft" id="ft1" style="top:150px;opacity:1"><div class="ico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#775A18" stroke-width="3" stroke-linejoin="round"><path d="M6 17l3-9h22l3 9M8 17v15h24V17M6 17h28M16 32v-8h8v8"/></svg></div>1 sede</div>
+        <div class="ft" id="ft2" style="top:280px;opacity:1"><div class="ico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#775A18" stroke-width="3" stroke-linecap="round"><circle cx="14" cy="14" r="5"/><circle cx="27" cy="14" r="5"/><path d="M5 32c1-6 5-9 9-9s8 3 9 9M18 32c1-6 5-9 9-9s8 3 9 9"/></svg></div>2 operatori<div class="ops"><div class="av" id="op1">G</div><div class="av" id="op2">M</div></div></div>
+        <div class="ft" id="ft4" style="top:410px;opacity:1"><div class="ico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#775A18" stroke-width="3" stroke-linecap="round"><rect x="6" y="9" width="28" height="25" rx="4"/><path d="M6 16h28M13 5v7M27 5v7"/></svg></div>Agenda e prenotazioni online</div>
+      </div>
+<!--@S4-->
+      <div id="plan" class="panel shadow">
+        <div class="ph">Il tuo piano Free</div><div class="pd">0 €</div>
+        <div class="ft" style="top:150px;opacity:1"><div class="ico">🏠</div>1 sede<div class="chk"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div class="ft" style="top:280px;opacity:1"><div class="ico">👥</div>2 operatori<div class="chk"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div id="ai"><small>ASSISTENTE IA</small><br><span class="q">Chi viene domani?</span><span class="a">Domani hai 6 appuntamenti.</span></div>
+        <div class="ft" id="ft3" style="top:720px"><div class="ico"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#775A18" stroke-width="3" stroke-linejoin="round"><path d="M8 10h24v16H17l-7 6v-6H8z"/></svg></div>Assistente IA<div class="chk" id="chkF"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+      </div>
+<!--@JS-->
+CFG.dotFrom='#chkF';
+/* emoji non affidabili nel render: icone come nella scena 3 */
+$$('#plan .ft .ico')[0].innerHTML=$('#ft1 .ico').innerHTML;$$('#plan .ft .ico')[1].innerHTML=$('#ft2 .ico').innerHTML;
+
+/* S1 · il cartellino oscilla a ogni battito; la camera entra nello «0 €» */
+tl.fromTo('#tagw',{rotation:-8},{rotation:0,duration:.8,ease:'elastic.out(1,.5)',immediateRender:false},0);
+[0.6,1.3,2.0].forEach((t,i)=>{tl.to('#tagw',{rotation:i%2?-7:7,duration:.18,yoyo:true,repeat:1,ease:'sine.inOut'},t);trema(t,i);});
+tuffo(540,1350,2.35);
+
+/* S2 · il piano Free: tocco su «Inizia con Free» */
+tl.fromTo('#r2',{scale:1.12},{scale:1,duration:.5,ease:'expo.out',immediateRender:false},S2T);
+tl.fromTo('#plan2',{rotationX:6,rotationY:-8},{rotationX:3,rotationY:4,duration:3.2,ease:'sine.inOut',immediateRender:false},S2T);
+tl.fromTo('#pl-p',{scale:.6,opacity:0,transformOrigin:'0 50%'},{scale:1,opacity:1,duration:.5,ease:'back.out(2)',immediateRender:false},3.15);
+tl.fromTo('#pl-s',{opacity:0,x:-20},{opacity:1,x:0,duration:.35,immediateRender:false},3.5);
+const GO={x:390,y:300+60};
+tap('#f2','#tp2',GO.x,GO.y,5.42,{from:{x:540,y:700}});
+tl.to('#pl-go .t',{opacity:0,duration:.12},5.47);tl.to('#pl-go',{backgroundColor:'#775A18',duration:.2},5.47);
+tl.fromTo('#pl-go .ok',{opacity:0,y:16},{opacity:1,y:0,duration:.3,ease:'back.out(2)',immediateRender:false},5.5);
+tl.set('#r2',{transformOrigin:`${150+GO.x}px ${620+GO.y}px`},5.5);tl.to('#r2',{scale:1.18,duration:.55,ease:'power2.in'},5.5);
+wave(150+GO.x,620+GO.y,5.55,S3T);
+
+/* S3 · cosa c'è dentro: una sede, due operatori */
+tl.fromTo('#plan3',{scale:.9,rotationX:10,rotationY:-8,z:-120},{scale:1,rotationX:5,rotationY:4,z:0,duration:.9,ease:'expo.out',immediateRender:false},S3T);
+tl.to('#plan3',{rotationX:3,rotationY:-3,duration:2.5,ease:'sine.inOut'},S3T+.9);
+['#ft1','#ft2','#ft4'].forEach((f,i)=>tl.fromTo(f,{opacity:0,x:-40},{opacity:1,x:0,duration:.4,ease:'back.out(1.6)',immediateRender:false},6.4+i*.55));
+tl.fromTo(['#op1','#op2'],{scale:0},{scale:1,duration:.35,stagger:.18,ease:'back.out(2.5)',immediateRender:false},7.2);
+
+/* S4 · e l'assistente è compreso */
+tl.fromTo('#r4',{scale:1.04},{scale:1.08,duration:CL-S4T-.5,ease:'sine.inOut',immediateRender:false},S4T);
+tl.fromTo('#plan',{rotationX:6,rotationY:-6},{rotationX:2,rotationY:3,duration:CL-S4T,ease:'sine.inOut',immediateRender:false},S4T);
+tl.fromTo('#ai',{opacity:0,y:40,scale:.95},{opacity:1,y:0,scale:1,duration:.45,ease:'back.out(1.6)',immediateRender:false},9.9);
+tl.fromTo('#ai .q',{opacity:0,x:-20},{opacity:1,x:0,duration:.3,immediateRender:false},10.2);
+tl.fromTo('#ai .a',{opacity:0,x:20},{opacity:1,x:0,duration:.3,immediateRender:false},10.75);
+tl.fromTo('#ft3',{opacity:0,y:30},{opacity:1,y:0,duration:.4,ease:'back.out(1.6)',immediateRender:false},11.1);
+tl.to('#chkF',{backgroundColor:'#C9B16C',duration:.15},11.5);
+tl.to('#chkF path',{strokeDashoffset:0,duration:.25,ease:'power2.out'},11.5);
+tl.fromTo('#chkF',{scale:1.3},{scale:1,duration:.35,ease:'back.out(2)',immediateRender:false},11.5);

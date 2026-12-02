@@ -1,0 +1,47 @@
+{
+  "numero": 60,
+  "nome": "il-commercialista",
+  "titolo": "Il commercialista",
+  "ossatura": "E",
+  "stile": "motion",
+  "tema": "chiaro",
+  "versione": 1,
+  "funzione": "statistiche, report operatori ed esportazioni Excel, CSV, PDF (piano Pro; COSA-GESTIAMO 8)",
+  "note": "26/11: lotto E «Annuncio» (52–61), cartello «Cerchiamo…»; stile Motion causa → effetto. Voci con strumenti/voci-cli.py.",
+  "scene": [
+    {
+      "schermo": [
+        "Cerchiamo",
+        "chi passa le sere",
+        "sui conti"
+      ],
+      "voce": "Cerchiamo chi passa le sere sui conti.",
+      "voce_inizio": 0.05
+    },
+    {
+      "schermo": [
+        "I numeri,",
+        "già pronti"
+      ],
+      "voce": "Con Beaflow, i numeri sono già pronti.",
+      "voce_inizio": 2.95
+    },
+    {
+      "schermo": [
+        "Incassi, servizi,",
+        "operatori"
+      ],
+      "voce": "Incassi, servizi e operatori.",
+      "voce_inizio": 6.3
+    },
+    {
+      "schermo": [
+        "Un file al",
+        "commercialista"
+      ],
+      "voce": "Un file, e il commercialista ha tutto.",
+      "voce_inizio": 9.8
+    }
+  ],
+  "dati": {}
+}

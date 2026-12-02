@@ -1,0 +1,42 @@
+[
+  {
+    "created_at": "2026-11-26T22:45:00.025255Z",
+    "display_name": "Eleven v4",
+    "id": "d8d79264-f3c2-4015-aee9-a69a7acbc90c",
+    "job_type": "elevenlabs_v4",
+    "min_result_url": null,
+    "params": {
+      "batch_size": 1,
+      "dialogue": [
+        {
+          "text": "Con Beaflow, ti prenotano dal profilo.",
+          "voice_id": "573e5163-59b3-4926-aab1-951ef2985f81",
+          "voice_type": "preset"
+        }
+      ],
+      "prompt": "Con Beaflow, ti prenotano dal profilo.",
+      "similarity_boost": null,
+      "stability": null,
+      "voices": [
+        {
+          "age": "young",
+          "gender": "male",
+          "id": "573e5163-59b3-4926-aab1-951ef2985f81",
+          "name": "Harrison",
+          "source": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice_preset/preview/725aa234-8c64-4a87-8f5e-220aca1375f7.mp3",
+          "supported_models": [
+            "elevenlabs",
+            "minimax",
+            "seed_speech",
+            "qwen_audio"
+          ],
+          "thumbnail_url": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice/thumbnail/36e3919a-08f5-44b1-b1d8-3f4d18a46378.webp",
+          "type": "preset",
+          "waveform_url": "https://d1xarpci4ikg0w.cloudfront.net/waveform/d8139797-ec25-4762-ad09-ea4ba9722696.json"
+        }
+      ]
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3LsB4XoxzLiS0ETnC5BLa6AO1hD/hf_20261126_224500_d8d79264-f3c2-4015-aee9-a69a7acbc90c.mp3",
+    "status": "completed"
+  }
+]

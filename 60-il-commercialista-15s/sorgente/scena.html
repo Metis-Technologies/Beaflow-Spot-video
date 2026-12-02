@@ -1,0 +1,88 @@
+<!--@ICONA-->
+<svg viewBox="0 0 40 40" fill="none" stroke="#9A3B2E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M10 5h14l7 7v23H10z"/><path d="M24 5v7h7M15 20h11M15 26h11"/></svg>
+<!--@CSS-->
+/* S1 · scontrini e fogli sparsi */
+.fg{position:absolute;width:220px;height:280px;border-radius:12px;background:#fff;padding:22px 20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 18px 30px -12px rgba(70,50,15,.35)}
+.fg i{display:block;height:10px;border-radius:5px;background:#E8DFCC}.fg i:nth-child(3n){width:60%}.fg b{font-size:26px;color:#4A4234;margin-top:auto;font-variant-numeric:tabular-nums}
+#fg1{left:130px;top:1120px;transform:rotate(-9deg)}#fg2{left:350px;top:1170px;transform:rotate(5deg)}#fg3{left:560px;top:1110px;transform:rotate(-3deg)}#fg4{left:760px;top:1180px;transform:rotate(8deg);width:190px}
+#fg5{left:250px;top:1400px;transform:rotate(4deg)}#fg6{left:560px;top:1420px;transform:rotate(-6deg)}
+/* S2 · la home: incasso di oggi */
+#home{left:150px;top:620px;width:780px;height:900px}
+.kp{position:absolute;left:44px;right:44px;border-radius:30px;background:#F4EEE2;padding:26px 30px}
+.kp small{font-size:24px;color:#7A705E;font-weight:600}
+.kp b{display:block;font-family:"Fraunces",serif;font-size:96px;font-weight:600;line-height:1.05;color:var(--nero);font-variant-numeric:tabular-nums}
+.kp em{font-style:normal;font-size:26px;font-weight:700;color:#3E7A4E}
+#k1{top:130px;height:250px}#k2{top:410px;height:180px}#k2 b{font-size:64px}
+#spark{position:absolute;left:44px;right:44px;top:620px;height:220px}
+/* S3 · i report */
+.rp{position:absolute;left:150px;width:780px;border-radius:40px;background:var(--porc);padding:26px 34px}
+.rp small{font-size:24px;letter-spacing:.06em;color:var(--ottone);font-weight:700}
+#rp1{top:600px;height:300px}#rp2{top:930px;height:280px}#rp3{top:1240px;height:270px}
+.bar{display:flex;align-items:center;gap:16px;margin-top:16px;font-size:24px;color:#4A4234}.bar i{display:block;height:26px;border-radius:13px;background:#C9B16C;transform-origin:0 50%}
+.bar span{width:150px}
+.op{display:flex;align-items:center;gap:16px;margin-top:14px;font-size:26px;font-weight:600}.op .av{width:52px;height:52px;font-size:24px}.op em{margin-left:auto;font-style:normal;color:#7A705E;font-weight:500;font-variant-numeric:tabular-nums}
+/* S4 · esporta */
+#exp{left:150px;top:620px;width:780px;height:900px}
+#exp-sub{position:absolute;left:44px;top:110px;font-size:27px;color:#7A705E}
+.fmt{position:absolute;top:190px;width:212px;height:150px;border-radius:30px;background:#F4EEE2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:30px;font-weight:700;color:#4A4234}
+.fmt i{width:62px;height:72px;border-radius:10px;border:4px solid #C9B16C;position:relative}
+#file{position:absolute;left:44px;right:44px;top:420px;height:140px;border-radius:30px;background:var(--ottone);color:#fff;display:flex;align-items:center;gap:22px;padding:0 28px;opacity:0}
+#file .nm{font-size:30px;font-weight:650}#file span{display:block;font-size:24px;opacity:.85;font-weight:500}
+#file .chk{margin-left:auto}
+<!--@S1-->
+      <div class="fg" id="fg1"><i></i><i></i><i></i><i></i><b>48,00</b></div><div class="fg" id="fg2"><i></i><i></i><i></i><b>25,00</b></div>
+      <div class="fg" id="fg3"><i></i><i></i><i></i><i></i><i></i><b>?</b></div><div class="fg" id="fg4"><i></i><i></i><b>12,50</b></div>
+      <div class="fg" id="fg5"><i></i><i></i><i></i><b>60,00</b></div><div class="fg" id="fg6"><i></i><i></i><i></i><i></i><b>totale?</b></div>
+<!--@S2-->
+      <div id="home" class="panel shadow"><div class="ph">Oggi</div><div class="pd">venerdì</div>
+        <div class="kp" id="k1"><small>Incasso di oggi</small><b id="inc">0 €</b><em>▲ rispetto all'anno scorso</em></div>
+        <div class="kp" id="k2"><small>Prenotazioni</small><b id="npr">0</b></div>
+        <svg id="spark" viewBox="0 0 692 220" preserveAspectRatio="none"><path id="spl" d="M0 190 L70 170 L140 176 L210 140 L280 150 L350 110 L420 120 L490 80 L560 90 L630 50 L692 40" fill="none" stroke="#C9B16C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+<!--@S3-->
+      <div class="rp shadow" id="rp1"><small>RICAVI NEL TEMPO</small><svg width="712" height="210" viewBox="0 0 712 210"><path id="rl" d="M0 180 C80 170 120 120 200 130 S330 70 420 90 S560 30 712 20" fill="none" stroke="#775A18" stroke-width="7" stroke-linecap="round"/></svg></div>
+      <div class="rp shadow" id="rp2"><small>SERVIZI PIÙ RICHIESTI</small>
+        <div class="bar"><span>Taglio</span><i style="width:420px"></i></div><div class="bar"><span>Colore</span><i style="width:300px"></i></div><div class="bar"><span>Manicure</span><i style="width:220px"></i></div></div>
+      <div class="rp shadow" id="rp3"><small>PERFORMANCE OPERATORI</small>
+        <div class="op"><div class="av">G</div>Giulia<em>42 prenotazioni</em></div><div class="op"><div class="av">M</div>Marco<em>35 prenotazioni</em></div><div class="op"><div class="av">E</div>Elena<em>28 prenotazioni</em></div></div>
+<!--@S4-->
+      <div id="exp" class="panel shadow"><div class="ph">Esporta</div><div id="exp-sub">Fatturato · novembre</div>
+        <div class="fmt" id="fx" style="left:44px"><i></i>Excel</div><div class="fmt" id="fc" style="left:284px"><i></i>CSV</div><div class="fmt" id="fp" style="left:524px"><i></i>PDF</div>
+        <div id="file"><svg width="56" height="64" viewBox="0 0 40 46" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="M6 3h20l9 9v31H6z"/><path d="M26 3v9h9"/></svg><div><div class="nm">fatturato_novembre.xlsx</div><span>pronto per il commercialista</span></div>
+          <div class="chk" id="chkX"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div class="finger" id="f4"></div><div class="tap" id="tp4"></div></div>
+<!--@JS-->
+CFG.dotFrom='#chkX';
+/* S1 · i fogli volano a ogni battito; la camera ci entra */
+[0.6,1.3,2.0].forEach((t,i)=>{trema(t,i);tl.to('.fg',{rotation:'+=6',y:'-=14',duration:.1,yoyo:true,repeat:1,stagger:.03},t);});
+tuffo(540,1350,2.35);
+
+/* S2 · l'incasso di oggi, già fatto */
+tl.fromTo('#r2',{scale:1.12},{scale:1,duration:.5,ease:'expo.out',immediateRender:false},S2T);
+tl.fromTo('#home',{rotationX:6,rotationY:-8},{rotationX:3,rotationY:4,duration:3.2,ease:'sine.inOut',immediateRender:false},S2T);
+const cnt={v:0,n:0};tl.to(cnt,{v:1240,n:18,duration:1.4,ease:'power2.out'},3.1);
+RENDER.push(t=>{if(t<S3T){{const n=Math.round(cnt.v);$('#inc').textContent=(n>=1000?Math.floor(n/1000)+'.'+String(n%1000).padStart(3,'0'):String(n))+' €';}$('#npr').textContent=Math.round(cnt.n);}});
+const spl=$('#spl'),SPL=spl.getTotalLength();spl.style.strokeDasharray=SPL;spl.style.strokeDashoffset=SPL;
+tl.to(spl,{strokeDashoffset:0,duration:1.2,ease:'power2.inOut'},3.6);
+tl.set('#r2',{transformOrigin:'540px 1000px'},5.45);tl.to('#r2',{scale:1.16,duration:.6,ease:'power2.in'},5.45);
+wave(860,700,5.5,S3T);
+
+/* S3 · incassi, servizi, operatori */
+['#rp1','#rp2','#rp3'].forEach((r,k)=>tl.fromTo(r,{opacity:0,y:50,scale:.95},{opacity:1,y:0,scale:1,duration:.45,ease:'back.out(1.6)',immediateRender:false},6.2+k*.35));
+const rl=$('#rl'),RL=rl.getTotalLength();rl.style.strokeDasharray=RL;rl.style.strokeDashoffset=RL;
+tl.to(rl,{strokeDashoffset:0,duration:1.1,ease:'power2.inOut'},6.5);
+tl.fromTo('.bar i',{scaleX:0},{scaleX:1,duration:.6,stagger:.12,ease:'power3.out',immediateRender:false},6.9);
+tl.fromTo('.op',{opacity:0,x:-30},{opacity:1,x:0,duration:.35,stagger:.12,immediateRender:false},7.3);
+tl.to('#r3',{scale:1.04,duration:3,ease:'sine.inOut'},S3T);
+
+/* S4 · un file per il commercialista */
+tl.fromTo('#r4',{scale:1.04},{scale:1.08,duration:CL-S4T-.5,ease:'sine.inOut',immediateRender:false},S4T);
+tl.fromTo('#exp',{rotationX:6,rotationY:-6},{rotationX:2,rotationY:3,duration:CL-S4T,ease:'sine.inOut',immediateRender:false},S4T);
+tl.fromTo('.fmt',{opacity:0,y:30},{opacity:1,y:0,duration:.35,stagger:.1,ease:'back.out(1.8)',immediateRender:false},9.7);
+const FX={x:44+106,y:190+75};
+tap('#f4','#tp4',FX.x,FX.y,10.5,{from:{x:400,y:600}});
+tl.to('#fx',{backgroundColor:'#775A18',color:'#fff',duration:.15},10.52);
+tl.fromTo('#file',{opacity:0,y:-80,scale:.6},{opacity:1,y:0,scale:1,duration:.5,ease:'back.out(1.6)',immediateRender:false},10.75);
+tl.to('#chkX',{backgroundColor:'#C9B16C',duration:.15},11.4);
+tl.to('#chkX path',{strokeDashoffset:0,duration:.25,ease:'power2.out'},11.4);
+tl.fromTo('#chkX',{scale:1.3},{scale:1,duration:.35,ease:'back.out(2)',immediateRender:false},11.4);

@@ -1,0 +1,47 @@
+{
+  "numero": 59,
+  "nome": "una-sola-agenda",
+  "titolo": "Una sola agenda",
+  "ossatura": "E",
+  "stile": "motion",
+  "tema": "chiaro",
+  "versione": 1,
+  "funzione": "agenda unica (banco, telefono, online) sincronizzata con Google Calendar del salone e di ogni operatore (COSA-GESTIAMO 1, 9)",
+  "note": "26/11: lotto E «Annuncio» (52–61), cartello «Cerchiamo…»; stile Motion causa → effetto. Voci con strumenti/voci-cli.py.",
+  "scene": [
+    {
+      "schermo": [
+        "Cerchiamo",
+        "chi ha",
+        "troppe agende"
+      ],
+      "voce": "Cerchiamo chi ha troppe agende.",
+      "voce_inizio": 0.05
+    },
+    {
+      "schermo": [
+        "Una sola",
+        "agenda"
+      ],
+      "voce": "Con Beaflow, un'agenda sola per tutti.",
+      "voce_inizio": 2.95
+    },
+    {
+      "schermo": [
+        "Anche su",
+        "Google Calendar"
+      ],
+      "voce": "Anche sul calendario del telefono.",
+      "voce_inizio": 6.3
+    },
+    {
+      "schermo": [
+        "Banco, telefono,",
+        "online"
+      ],
+      "voce": "Banco, telefono o online: tutto lì.",
+      "voce_inizio": 9.8
+    }
+  ],
+  "dati": {}
+}

@@ -1,0 +1,109 @@
+<!--@ICONA-->
+<svg viewBox="0 0 40 40" fill="none" stroke="#9A3B2E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="21" r="13"/><path d="M20 13v8l5 4M9 5l-4 4M31 5l4 4"/></svg>
+<!--@CSS-->
+/* S1 · poltrona vuota e orologio */
+.tile2{position:absolute;top:1120px;width:300px;height:340px;border-radius:44px;background:var(--porc);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font-size:28px;font-weight:600;color:#7A705E}
+#chair{left:200px}#clock{left:580px}
+#clock svg,#chair svg{width:170px;height:170px}
+/* S2 · i promemoria sul telefono */
+#ph2{left:310px;top:640px}
+#lock{position:absolute;inset:0;background:linear-gradient(170deg,#2A2218,#121010)}
+#lock-t{position:absolute;left:0;right:0;top:110px;text-align:center;font-size:112px;font-weight:300;color:#F6F0E4;letter-spacing:-.02em}
+#lock-d{position:absolute;left:0;right:0;top:240px;text-align:center;font-size:28px;color:#CFC4AC}
+.nt{position:absolute;left:22px;right:22px;border-radius:30px;background:rgba(255,253,248,.92);padding:20px 22px;display:flex;gap:16px;align-items:flex-start;opacity:0}
+.nt .ic{width:58px;height:58px;border-radius:16px;background:#111;border:2px solid rgba(201,177,108,.7);flex:none;display:flex;align-items:center;justify-content:center;font-family:"Fraunces",serif;font-size:36px;font-weight:600;color:var(--oro)}
+.nt b{display:block;font-size:24px;color:var(--nero)}.nt span{display:block;font-size:22px;color:#4A4234;margin-top:4px;line-height:1.3}
+#n1{top:330px}#n2{top:480px}
+/* S3 · acconto online */
+#pay{left:150px;top:600px;width:780px;height:960px}
+#pay .ph{top:44px}
+#py-s{position:absolute;left:44px;top:110px;font-size:27px;color:#7A705E}
+#py-r{position:absolute;left:44px;right:44px;top:180px;height:120px;border-radius:26px;background:#F4EEE2;display:flex;align-items:center;gap:20px;padding:0 26px;font-size:30px;font-weight:600}
+#py-r span{margin-left:auto;font-size:26px;color:#7A705E;font-weight:500}
+#tg{position:absolute;left:44px;right:44px;top:340px;height:120px;border-radius:26px;border:3px solid #EFE6D3;display:flex;align-items:center;padding:0 26px;font-size:30px;font-weight:600}
+#tg i{margin-left:auto;width:96px;height:54px;border-radius:27px;background:#D9CBAE;position:relative}
+#tg i b{position:absolute;left:5px;top:5px;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+#py-n{position:absolute;left:44px;right:44px;top:490px;font-size:26px;color:#7A705E;line-height:1.4}
+#paygo{left:44px;right:44px;bottom:44px}#paygo .ok{position:absolute;opacity:0}
+/* S4 · l'agenda di oggi */
+#ag{left:150px;top:620px;width:780px;height:860px}
+.canc{position:absolute;right:40px;padding:8px 16px;border-radius:18px;background:rgba(154,59,46,.12);color:var(--rosso);font-size:22px;font-weight:700;opacity:0}
+<!--@S1-->
+      <div class="tile2 shadow" id="chair"><svg viewBox="0 0 64 64" fill="none" stroke="#775A18" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 30V14a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v16"/><path d="M12 30h40v10H12zM20 40v8M44 40v8M32 48v8M22 56h20"/></svg>Poltrona libera</div>
+      <div class="tile2 shadow" id="clock"><svg viewBox="0 0 64 64" fill="none" stroke="#775A18" stroke-width="3.2" stroke-linecap="round"><circle cx="32" cy="32" r="24"/><path id="hm" d="M32 32V18"/><path id="hh" d="M32 32l9 5"/></svg>10:20</div>
+<!--@S2-->
+      <div class="phone shadow" id="ph2"><div class="screen"><div class="notch"></div>
+        <div id="lock"><div id="lock-t">9:00</div><div id="lock-d">martedì</div></div>
+        <div class="nt" id="n1"><div class="ic">b</div><div><b>Promemoria · email</b><span>Domani alle 10:00<br>Taglio · Studio Aurora</span></div></div>
+        <div class="nt" id="n2"><div class="ic">b</div><div><b>Tra un'ora</b><span>Taglio alle 10:00</span></div></div>
+        <div class="finger lt" id="f2"></div><div class="tap" id="tp2"></div></div></div>
+<!--@S3-->
+      <div id="pay" class="panel shadow"><div class="ph">Conferma</div><div id="py-s">Studio Aurora · domani 10:00</div>
+        <div id="py-r"><div class="av">T</div>Taglio<span>45 min</span></div>
+        <div id="tg">Acconto online<i><b></b></i></div>
+        <div id="py-n">Il saldo si paga in salone.</div>
+        <div id="paygo" class="btn"><span class="t">Paga l'acconto</span><span class="ok">Acconto pagato ✓</span></div>
+        <div class="finger" id="f3"></div><div class="tap" id="tp3"></div></div>
+<!--@S4-->
+      <div id="ag" class="panel shadow"><div class="ph">Oggi</div><div class="pd">martedì</div><div id="arows"></div></div>
+<!--@EXTRA-->
+  <div class="dark" id="nb"><div class="ic"><svg width="44" height="44" viewBox="0 0 40 40"><path d="M10 21l7 7 14-15" fill="none" stroke="#C9B16C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div><b>Acconto pagato</b><span>Giulia · Taglio · 10:00</span></div></div>
+  <div class="bub" id="wl"><div class="av">S</div><div><b>Sara · in attesa</b><span>Si è liberato un posto alle 11:00</span></div></div>
+<!--@JS-->
+const riga=(id,h,a,n,sv,top,extra='')=>`<div class="lrow" id="${id}" style="top:${top}px"><div class="h">${h}</div><div class="av">${a}</div><div><span class="nm">${n}</span><span class="sv">· ${sv}</span></div>${extra}</div>`;
+const CHK=`<div class="chk" id="chkS" style="margin-left:auto"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>`;
+$('#arows').innerHTML=riga('a1','9:00','A','Anna','Piega',130)+riga('a2','10:00','G','Giulia','Taglio',254,'<div class="pill">acconto ✓</div>')
+  +riga('a3','11:00','M','Marco','Barba',378,'<div class="canc" id="cx">Annullato</div>')+`<div class="free" id="af" style="top:378px;opacity:0"><div class="h">11:00</div><div>libero</div></div>`
+  +`<div class="ring" id="ringS" style="top:366px"></div>`+riga('a4','11:00','S','Sara','Taglio',378,CHK)+riga('a5','12:00','E','Elena','Manicure',502);
+gsap.set('#a4',{opacity:0});$('#a4').classList.add('gold');$('#a2').classList.add('gold');gsap.set('#a2',{opacity:0});
+CFG.dotFrom='#chkS';
+
+/* S1 · l'orologio corre, la poltrona resta vuota; la camera entra nell'orologio */
+const ore={a:0};tl.to(ore,{a:1,duration:2.3,ease:'power1.in'},0);
+RENDER.push(t=>{if(t<S2T){$('#hm').setAttribute('transform',`rotate(${(ore.a*720).toFixed(1)} 32 32)`);$('#hh').setAttribute('transform',`rotate(${(ore.a*60).toFixed(1)} 32 32)`);}});
+[0.6,1.3,2.0].forEach((t,i)=>{trema(t,i);tl.to('#clock',{rotation:i%2?-3:3,duration:.05,yoyo:true,repeat:3},t);tl.to('#chair',{opacity:.55,duration:.12,yoyo:true,repeat:1},t);});
+tuffo(730,1290,2.35);
+
+/* S2 · il promemoria arriva da solo (email il giorno prima, notifica un'ora prima) */
+tl.fromTo('#r2',{scale:1.12},{scale:1,duration:.5,ease:'expo.out',immediateRender:false},S2T);
+tl.fromTo('#ph2',{rotationY:12,rotationX:5,z:-60},{rotationY:-4,rotationX:3,z:0,duration:3.2,ease:'sine.inOut',immediateRender:false},S2T);
+tl.fromTo('#n1',{opacity:0,y:-60,scale:.9},{opacity:1,y:0,scale:1,duration:.45,ease:'back.out(1.6)',immediateRender:false},3.3);
+tl.to('#ph2',{rotationZ:1.2,duration:.045,yoyo:true,repeat:5,ease:'sine.inOut'},3.3);
+tl.fromTo('#n2',{opacity:0,y:-60,scale:.9},{opacity:1,y:0,scale:1,duration:.45,ease:'back.out(1.6)',immediateRender:false},4.3);
+tl.to('#ph2',{rotationZ:-1.2,duration:.045,yoyo:true,repeat:5,ease:'sine.inOut'},4.3);
+const N1=centerIn($('#n1'),$('#ph2 .screen'));
+tap('#f2','#tp2',N1.x,N1.y,5.42,{from:{x:N1.x+60,y:N1.y+400}});
+tl.to('#n1',{scale:.96,duration:.09,yoyo:true,repeat:1},5.42);
+tl.set('#r2',{transformOrigin:`${326+N1.x}px ${656+N1.y}px`},5.45);tl.to('#r2',{scale:1.18,duration:.6,ease:'power2.in'},5.45);
+wave(326+N1.x,656+N1.y,5.5,S3T);
+
+/* S3 · acconto online: interruttore acceso, «Paga l'acconto» */
+tl.fromTo('#pay',{scale:.9,rotationX:10,rotationY:-8,z:-120},{scale:1,rotationX:5,rotationY:4,z:0,duration:.9,ease:'expo.out',immediateRender:false},S3T);
+tl.to('#pay',{rotationX:3,rotationY:-3,duration:2.5,ease:'sine.inOut'},S3T+.9);
+const TG={x:44+692-26-48,y:340+60},PG={x:390,y:960-44-60};
+tap('#f3','#tp3',TG.x,TG.y,7.0,{from:{x:600,y:760}});
+tl.to('#tg i',{backgroundColor:'#775A18',duration:.2},7.02);tl.to('#tg i b',{x:42,duration:.25,ease:'back.out(2)'},7.02);
+tl.to('#tg',{borderColor:'#C9B16C',duration:.2},7.02);
+tap('#f3','#tp3',PG.x,PG.y,8.0,{from:TG});
+tl.to('#paygo .t',{opacity:0,duration:.12},8.05);tl.to('#paygo',{backgroundColor:'#775A18',duration:.2},8.05);
+tl.fromTo('#paygo .ok',{opacity:0,y:16},{opacity:1,y:0,duration:.3,ease:'back.out(2)',immediateRender:false},8.1);
+vola($('#nb'),8.7,9.15,{x:540,y:1460},{x:540,y:560},{s0:.55,s1:1,arco:-40,r:2,fino:S4T});
+
+/* S4 · la conferma entra alle 10:00; Marco annulla, il posto va a chi è in attesa */
+const IMP=S4T+.36;
+tl.fromTo('#r4',{scale:1.04},{scale:1.08,duration:CL-S4T-.5,ease:'sine.inOut',immediateRender:false},S4T);
+tl.fromTo('#ag',{rotationX:6,rotationY:-6},{rotationX:2,rotationY:3,duration:CL-S4T,ease:'sine.inOut',immediateRender:false},S4T);
+vola($('#nb'),S4T,IMP,{x:540,y:560},()=>screenOf($('#a2')),{s0:1,s1:1.1,arco:-30,r:-3,fino:IMP+.12,ease:'power2.in'});
+tl.set('#a2',{opacity:1},IMP);tl.fromTo('#a2',{scale:1.1},{scale:1,duration:.4,ease:'back.out(2.2)',immediateRender:false},IMP);
+tl.to('#ag',{y:10,duration:.06,yoyo:true,repeat:1,ease:'power2.out'},IMP);
+tl.to('#cx',{opacity:1,duration:.2},10.35);tl.to('#a3',{x:-14,duration:.05,yoyo:true,repeat:3},10.35);
+tl.to('#a3',{opacity:0,scale:.95,duration:.3,ease:'power2.in'},10.75);tl.to('#af',{opacity:1,duration:.25},10.85);
+vola($('#wl'),10.95,11.45,{x:820,y:1600},()=>screenOf($('#af')),{s0:.8,s1:1.4,arco:-120,r:6,fino:11.57,ease:'power2.inOut',prima:.0});
+tl.fromTo('#wl',{},{},10.95);
+tl.set('#a4',{opacity:1},11.45);tl.set('#af',{opacity:0},11.45);
+tl.fromTo('#a4',{scale:1.12},{scale:1,duration:.4,ease:'back.out(2.2)',immediateRender:false},11.45);
+tl.fromTo('#ringS',{opacity:1,scale:.97},{opacity:0,scale:1.1,duration:.6,ease:'power2.out',immediateRender:false},11.45);
+tl.to('#chkS',{backgroundColor:'#C9B16C',duration:.15},11.75);
+tl.to('#chkS path',{strokeDashoffset:0,duration:.25,ease:'power2.out'},11.75);
+tl.fromTo('#chkS',{scale:1.3},{scale:1,duration:.35,ease:'back.out(2)',immediateRender:false},11.75);

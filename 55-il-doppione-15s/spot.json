@@ -1,0 +1,47 @@
+{
+  "numero": 55,
+  "nome": "il-doppione",
+  "titolo": "Il doppione",
+  "ossatura": "E",
+  "stile": "motion",
+  "tema": "chiaro",
+  "versione": 1,
+  "funzione": "nessun doppione: slot occupato non prenotabile, online e al banco (COSA-GESTIAMO 2)",
+  "note": "26/11: lotto E «Annuncio» (52–61), cartello «Cerchiamo…»; stile Motion causa → effetto. Voci con strumenti/voci-cli.py.",
+  "scene": [
+    {
+      "schermo": [
+        "Cerchiamo",
+        "chi ha fatto",
+        "un doppione"
+      ],
+      "voce": "Cerchiamo chi ha fatto un doppione.",
+      "voce_inizio": 0.05
+    },
+    {
+      "schermo": [
+        "Due clienti,",
+        "stessa ora"
+      ],
+      "voce": "Due clienti, stessa ora.",
+      "voce_inizio": 2.95
+    },
+    {
+      "schermo": [
+        "Non succede",
+        "più"
+      ],
+      "voce": "Con Beaflow, non succede più.",
+      "voce_inizio": 6.3
+    },
+    {
+      "schermo": [
+        "Online",
+        "o al banco"
+      ],
+      "voce": "Né online, né al banco.",
+      "voce_inizio": 9.8
+    }
+  ],
+  "dati": {}
+}

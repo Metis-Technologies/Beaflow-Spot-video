@@ -1,0 +1,47 @@
+{
+  "numero": 61,
+  "nome": "moduli-a-penna",
+  "titolo": "Moduli a penna",
+  "ossatura": "E",
+  "stile": "motion",
+  "tema": "chiaro",
+  "versione": 1,
+  "funzione": "moduli per i clienti (ingresso, consenso con una casella) compilati nella prenotazione online, risposte nella scheda (COSA-GESTIAMO 5, 11)",
+  "note": "26/11: lotto E «Annuncio» (52–61), cartello «Cerchiamo…»; stile Motion causa → effetto. Voci con strumenti/voci-cli.py.",
+  "scene": [
+    {
+      "schermo": [
+        "Cerchiamo",
+        "chi fa compilare",
+        "moduli a penna"
+      ],
+      "voce": "Cerchiamo chi fa compilare moduli a penna.",
+      "voce_inizio": 0.05
+    },
+    {
+      "schermo": [
+        "Lo compila",
+        "prenotando"
+      ],
+      "voce": "Con Beaflow, il cliente lo compila online.",
+      "voce_inizio": 2.95
+    },
+    {
+      "schermo": [
+        "Consenso con",
+        "una spunta"
+      ],
+      "voce": "Ingresso e consenso, con una spunta.",
+      "voce_inizio": 6.3
+    },
+    {
+      "schermo": [
+        "Le risposte,",
+        "nella scheda"
+      ],
+      "voce": "E tu leggi tutto nella sua scheda.",
+      "voce_inizio": 9.8
+    }
+  ],
+  "dati": {}
+}

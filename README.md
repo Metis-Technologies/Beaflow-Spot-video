@@ -10,6 +10,7 @@ Archivio di lavoro degli spot motion design 9:16 per Beaflow: regole, testi, sor
 16 … 40                spot Premium 3D (16 scuro, dal 17 variante chiara)
 25-agenda-piena-<settore>-15s/   versioni di settore di uno spot base
 comune/                musica della serie, logo, frase di chiusura della voce
+social/                base dei contenuti social: hook-virali.md, il gancio d'apertura obbligatorio di ogni video
 strumenti/             motore comune e script per creare, renderizzare e controllare gli spot
 consegne/              zip da inviare (fuori da git)
 ```

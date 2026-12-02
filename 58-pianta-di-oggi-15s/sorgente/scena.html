@@ -1,0 +1,86 @@
+<!--@ICONA-->
+<svg viewBox="0 0 40 40" fill="none" stroke="#9A3B2E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M20 6l14 7-14 7-14-7z"/><path d="M6 20l14 7 14-7M6 27l14 7 14-7"/></svg>
+<!--@CSS-->
+/* S1 · i foglietti della memoria */
+.nota{position:absolute;width:300px;padding:26px 24px;border-radius:14px;background:#FFF6D8;font-size:30px;font-weight:600;color:#4A4234;line-height:1.25;box-shadow:0 18px 30px -12px rgba(70,50,15,.35)}
+#no1{left:120px;top:1110px;transform:rotate(-6deg)}#no2{left:430px;top:1180px;transform:rotate(4deg)}#no3{left:700px;top:1100px;transform:rotate(-3deg);width:260px}
+#no4{left:260px;top:1400px;transform:rotate(3deg)}#no5{left:620px;top:1420px;transform:rotate(-5deg)}
+/* S2–S4 · la pianta isometrica */
+#iso{position:absolute;left:540px;top:1060px;width:0;height:0;transform-style:preserve-3d}
+#floor{position:absolute;left:-360px;top:-360px;width:720px;height:720px;transform:rotateX(58deg) rotateZ(-45deg);transform-style:preserve-3d;border-radius:30px;
+  background:#FFFDF8;box-shadow:0 0 0 14px #EFE5D2;background-image:linear-gradient(#EFE6D3 2px,transparent 2px),linear-gradient(90deg,#EFE6D3 2px,transparent 2px);background-size:120px 120px}
+.ob{position:absolute;width:110px;height:110px;border-radius:18px;display:flex;align-items:center;justify-content:center;filter:drop-shadow(8px 8px 0 rgba(150,120,60,.35))}
+.ob.st{background:#F1E6D0;box-shadow:0 0 0 4px #E2D2B2 inset}
+.ob.la{background:#DCE6E6;box-shadow:0 0 0 4px #BBCDCD inset;border-radius:55px}
+.ob.re{background:#E9D6A8;box-shadow:0 0 0 4px #C9B16C inset;width:230px}
+.ob.ca{background:#EDE0F0;box-shadow:0 0 0 4px #D3BFD9 inset;width:230px;height:230px}
+.ob.wa{background:#F4EEE2;box-shadow:0 0 0 4px #E3D7BE inset;width:230px}
+.ob b{display:none}
+.pin{position:absolute;left:0;top:0;width:96px;margin:-140px 0 0 -48px;display:flex;flex-direction:column;align-items:center;opacity:0}
+.pin .av{width:88px;height:88px;font-size:38px;border:5px solid #fff;box-shadow:0 10px 20px -8px rgba(70,50,15,.45)}
+.pin span{margin-top:6px;padding:4px 12px;border-radius:12px;background:#151311;color:#fff;font-size:22px;font-weight:650;white-space:nowrap}
+.pin.go .av{background:var(--oro);color:var(--nero)}
+#det{position:absolute;left:150px;top:640px;width:780px;padding:36px 40px;border-radius:44px;background:var(--porc);opacity:0}
+#det small{font-size:24px;letter-spacing:.12em;color:var(--ottone);font-weight:700}
+#det .r{display:flex;align-items:center;gap:18px;margin-top:18px;font-size:32px;font-weight:650}
+#det .r span{font-size:28px;color:#7A705E;font-weight:500}
+<!--@S1-->
+      <div class="nota" id="no1">Sara in cabina 2?</div><div class="nota" id="no2">Luca alle 11, con chi?</div><div class="nota" id="no3">Postazione 3 libera?</div>
+      <div class="nota" id="no4">Lavaggio occupato</div><div class="nota" id="no5">Chi c'è oggi?</div>
+<!--@S2-->
+      <div id="iso"><div id="floor">
+        <div class="ob st" id="o1" style="left:5px;top:5px"><b>1</b></div><div class="ob st" id="o2" style="left:125px;top:5px"><b>2</b></div><div class="ob st" id="o3" style="left:245px;top:5px"><b>3</b></div>
+        <div class="ob la" id="o4" style="left:485px;top:5px"><b>Lav.</b></div><div class="ob la" id="o5" style="left:605px;top:5px"></div>
+        <div class="ob ca" id="o6" style="left:485px;top:245px"><b>Cabina</b></div>
+        <div class="ob re" id="o7" style="left:5px;top:485px"><b>Reception</b></div>
+        <div class="ob wa" id="o8" style="left:365px;top:605px"><b>Attesa</b></div>
+      </div></div>
+<!--@S3-->
+<!--@S4-->
+<!--@EXTRA-->
+  <div class="pin" id="p1"><div class="av">G</div><span>Giulia</span></div>
+  <div class="pin" id="p2"><div class="av">M</div><span>Marco</span></div>
+  <div class="pin" id="p3"><div class="av">E</div><span>Elena</span></div>
+  <div class="finger" id="f4" style="z-index:9"></div><div class="tap" id="tp4" style="z-index:9"></div>
+  <div id="det" class="shadow"><small>APPUNTAMENTO · POSTAZIONE 2</small>
+    <div class="r"><div class="av" style="background:var(--oro);color:var(--nero)">S</div>Sara<span>· Taglio</span></div>
+    <div class="r">10:30 – 11:15<span>· con Marco</span><div class="chk" id="chkP" style="margin-left:auto;background:rgba(119,90,24,.2)"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M8 18l6 6 12-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div></div>
+<!--@JS-->
+/* la pianta resta la stessa nelle scene 2–4: la sposto nella scena giusta e cambio inquadratura */
+const iso=$('#iso');
+RENDER.push(t=>{const dest=t>=S4T?'#r4':t>=S3T?'#r3':'#r2';if(iso.parentNode!==$(dest))$(dest).appendChild(iso);});
+CFG.dotFrom='#chkP';
+CFG.titoli={t4:[S4T+.3,12.15]};
+
+/* S1 · i foglietti tremano a ogni battito; la camera entra nel mucchio */
+[0.6,1.3,2.0].forEach((t,i)=>{trema(t,i);tl.to('.nota',{y:'-=10',duration:.08,yoyo:true,repeat:1,stagger:.03},t);});
+tl.fromTo('.nota',{opacity:0,scale:.8},{opacity:1,scale:1,duration:.3,stagger:.08,ease:'back.out(2)',immediateRender:false},0.05);
+tuffo(540,1330,2.35);
+
+/* S2 · il salone dall'alto: gli oggetti si alzano dalla griglia */
+tl.fromTo('#iso',{scale:.65,rotation:-8},{scale:.9,rotation:0,duration:.9,ease:'expo.out',immediateRender:false},S2T);
+tl.to('#iso',{rotation:3,scale:.93,duration:2.3,ease:'sine.inOut'},S2T+.9);
+tl.fromTo('.ob',{scale:0,opacity:0},{scale:1,opacity:1,duration:.35,stagger:.12,ease:'back.out(2.2)',immediateRender:false},3.2);
+
+/* S3 · chi è di turno, e dove: gli operatori atterrano sulle postazioni */
+const PIN=[['#p1','#o1'],['#p2','#o2'],['#p3','#o6']];
+const pinPos={};
+PIN.forEach(([p,o],k)=>{const t=6.45+k*.4;const pp={u:0,a:0};pinPos[p]=pp;
+  tl.to(pp,{a:1,duration:.15},t);tl.to(pp,{u:1,duration:.45,ease:'bounce.out'},t);});
+RENDER.push(t=>{PIN.forEach(([p,o])=>{const el=$(p),pp=pinPos[p];if(t<S3T||t>=12.42){el.style.opacity=0;return;}
+  const c=screenOf($(o));el.style.opacity=pp.a;el.style.transform=`translate(${c.x.toFixed(1)}px,${(c.y-160*(1-pp.u)).toFixed(1)}px)`;});});
+tl.fromTo('#iso',{scale:.93,rotation:3},{scale:.96,rotation:-2,duration:3.3,ease:'sine.inOut',immediateRender:false},S3T);
+
+/* S4 · un tocco sulla postazione 2 apre l'appuntamento */
+tl.set('#iso',{scale:.96,rotation:-3,y:300},S4T);tl.to('#iso',{scale:.99,rotation:0,duration:CL-S4T-.5,ease:'sine.inOut'},S4T);
+RENDER.push(t=>{const f=$('#f4');if(t<9.75||t>10.4){return;}});
+const fp={a:0,u:0};tl.to(fp,{a:1,duration:.3},9.75);tl.to(fp,{u:1,duration:.35,ease:'power3.out'},9.75);tl.to(fp,{a:0,duration:.15},10.3);
+RENDER.push(t=>{const f=$('#f4'),r=$('#tp4');if(t<9.7||t>10.7){f.style.opacity=0;r.style.opacity=0;return;}
+  const c=screenOf($('#o2'));f.style.opacity=fp.a;f.style.left=(c.x+150*(1-fp.u)).toFixed(1)+'px';f.style.top=(c.y+240*(1-fp.u)).toFixed(1)+'px';
+  const k=Math.max(0,Math.min(1,(t-10.12)/.45));r.style.left=c.x+'px';r.style.top=c.y+'px';r.style.opacity=t>10.12?(1-k)*.95:0;r.style.transform=`scale(${.3+1.3*k})`;});
+tl.to('#o2',{backgroundColor:'#C9B16C',duration:.15},10.12);
+tl.fromTo('#det',{opacity:0,y:60,scale:.9},{opacity:1,y:0,scale:1,duration:.5,ease:'back.out(1.6)',immediateRender:false},10.4);
+tl.to('#det',{opacity:0,duration:.25},12.42);
+tl.to('#chkP',{backgroundColor:'#C9B16C',duration:.15},11.3);
+tl.to('#chkP path',{strokeDashoffset:0,duration:.25,ease:'power2.out'},11.3);
+tl.fromTo('#chkP',{scale:1.3},{scale:1,duration:.35,ease:'back.out(2)',immediateRender:false},11.3);

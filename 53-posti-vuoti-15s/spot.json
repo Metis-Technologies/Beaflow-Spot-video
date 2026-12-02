@@ -1,0 +1,47 @@
+{
+  "numero": 53,
+  "nome": "posti-vuoti",
+  "titolo": "Posti vuoti",
+  "ossatura": "E",
+  "stile": "motion",
+  "tema": "chiaro",
+  "versione": 1,
+  "funzione": "prenotazioni dal link della pagina pubblica, anche fuori orario (confermato: link di prenotazione, prenotazione online)",
+  "note": "26/11: lotto E «Annuncio» (52–61), cartello «Cerchiamo…»; stile Motion causa → effetto. Voci con strumenti/voci-cli.py.",
+  "scene": [
+    {
+      "schermo": [
+        "Cerchiamo",
+        "saloni con",
+        "posti vuoti"
+      ],
+      "voce": "Cerchiamo saloni con posti vuoti.",
+      "voce_inizio": 0.05
+    },
+    {
+      "schermo": [
+        "Prenotano dal",
+        "tuo profilo"
+      ],
+      "voce": "Con Beaflow, ti prenotano dal profilo.",
+      "voce_inizio": 2.95
+    },
+    {
+      "schermo": [
+        "Anche",
+        "di sera"
+      ],
+      "voce": "Anche di sera, dal divano.",
+      "voce_inizio": 6.3
+    },
+    {
+      "schermo": [
+        "I posti si",
+        "riempiono"
+      ],
+      "voce": "E i posti vuoti si riempiono.",
+      "voce_inizio": 9.8
+    }
+  ],
+  "dati": {}
+}
